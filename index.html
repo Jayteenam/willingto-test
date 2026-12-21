@@ -3,20 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>[테스트] 윌링투 WILLINGTO</title>
-<meta name="robots" content="noindex,nofollow">
-<meta name="description" content="윌링투는 기획부터 디자인, 제작, 설치, 운영까지 한 건물에서 진행하는 종합 BTL 대행사입니다. 스포츠 대회, 브랜드 행사, 디자인·제작, 잔디 사업을 합니다.">
-<meta property="og:title" content="윌링투 WILLINGTO">
-<meta property="og:description" content="경험을 넘어, 영감으로.">
-<meta property="og:type" content="website">
+<title>[스튜디오] 윌링투 홈페이지 2안 (작업본)</title>
+<meta name="claude:search" content="광고·행사 대행사 윌링투의 기업 홈페이지 시안 작업본입니다. 3D 사옥 라인 드로잉 히어로, 연혁, 사업부별 프로젝트 갤러리, 파트너 로고, 약도와 문의 폼으로 구성됩니다. 네이비와 라임 색의 기업 사이트, 에이전시 포트폴리오 사이트에 가깝습니다.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Serif+KR:wght@600;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Han+Sans&display=swap">
 <style>
 /* VOICE: 한 사람의 포트폴리오처럼, 회사 자체가 주인공. 자신 있고 장난기 있는 선언.
    IDEA: 레이서 개인 사이트의 '인물 + 와이어 헬멧' 자리에 윌링투 사옥을 세운다. 마우스를 대면 사옥의 뼈대(와이어)가 드러난다.
    PICTURE: 종이색 바탕 등고선 위 가운데 사옥 컷아웃, 커서 주변 원 안에서 라임 와이어프레임으로 바뀜.
-   COLOUR and TYPE: 종이 #F2F0EA / 네이비 #0D1830 번갈아, 라임 #D4F25A. Pretendard 900 + 세리프(Noto Serif KR, Instrument Serif) 강조어.
+   COLOUR and TYPE: 종이 #F2F0EA / 네이비 #0D1830 번갈아, 라임 #D4F25A. 고딕 계열만 사용(명조·세리프 금지, JT 2026-12-19). 본문 Pretendard, 강조어 Black Han Sans, 슬로건 Anton.
    LAYOUT: 히어로 → 흐르는 선언 → 문장 선언 → 흩어진 현장 사진 → 현장/사옥 갈림 → 층 안내 → 현장 명예의 전당 → 파트너 → 엔드카드 푸터. */
 :root{color-scheme:light;--paper:#F2F0EA;--paper2:#E8E5DC;--navy:#0D1830;--navy2:#16244A;--ink:#141A24;--mut:#5A6170;--lime:#D4F25A;--limeD:#A9C63A;--line:rgba(20,26,36,.14)}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
@@ -28,8 +24,8 @@ img{display:block;max-width:100%}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--limeD);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1280px;margin:0 auto;padding:0 max(4vw,20px)}
-.serif{font-family:"Noto Serif KR","Instrument Serif","Noto Serif KR",serif;font-weight:600;letter-spacing:-.02em}
-.it{font-family:"Instrument Serif","Noto Serif KR",serif;font-style:italic;font-weight:400;letter-spacing:0}
+.serif{font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif;font-synthesis:none;font-weight:400;letter-spacing:-.02em}
+.it{font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif;font-synthesis:none;font-weight:400;letter-spacing:0}
 
 /* loader */
 .loader{position:fixed;inset:0;z-index:100;background:var(--lime);display:grid;place-items:end center;padding-bottom:28px;font-weight:900;font-size:12px;letter-spacing:.14em;color:var(--navy);transition:transform .9s cubic-bezier(.7,0,.2,1)}
@@ -151,6 +147,7 @@ button{font:inherit;color:inherit}
 .ad-form label small{font-weight:600;color:#5A6170;margin-left:4px}
 .ad-form input:not([type=checkbox]):not([type=range]):not([type=file]),.ad-form select,.ad-form textarea,.ad-addrow input{width:100%;min-height:42px;padding:9px 12px;border:1.5px solid #cfccc3;border-radius:9px;background:#fff}
 .ad-form textarea{min-height:80px;resize:vertical;line-height:1.6}
+.ad-addrow.ad-mailrow{grid-template-columns:1fr auto auto;align-items:center}.ad-mailrow input{min-width:0}.ad-dom{font-size:14px;font-weight:700;color:#5A6172;white-space:nowrap}
 .ad-form input:focus,.ad-form select:focus,.ad-form textarea:focus,.ad-addrow input:focus,.ad-bar input:focus{outline:none;border-color:#0D1830;box-shadow:0 0 0 3px rgba(212,242,90,.6)}
 .ad-form input:disabled{background:#F4F2EC;color:#5A6170}
 .ad-up{display:flex!important;gap:14px;align-items:center;padding:14px;border:2px dashed #9aa0ac;border-radius:12px;background:#fff;cursor:pointer;margin:0!important;font-size:inherit!important;font-weight:inherit!important;color:inherit!important}
@@ -230,7 +227,7 @@ button{font:inherit;color:inherit}
 .top>*{pointer-events:auto}
 .lg{line-height:.92;font-size:24px;color:#00113E;mix-blend-mode:normal}
 .lg span{display:block}
-.lg .a{font-family:"Instrument Serif","Noto Serif KR",serif;font-size:27px;letter-spacing:.01em}
+.lg .a{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;font-size:27px;letter-spacing:.01em}
 .lg .b{font-weight:900;letter-spacing:-.01em}
 .mono{position:absolute;left:50%;top:20px;transform:translateX(-50%);width:30px;height:30px;color:#00113E}
 .tr{display:flex;gap:8px}
@@ -278,19 +275,20 @@ button{font:inherit;color:inherit}
 
 /* collage */
 .col{position:relative;padding:clamp(70px,9vw,120px) 0;overflow:hidden;isolation:isolate}
-.cgrid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:start}
-.ph{margin:0}
-.ph figcaption{font-size:12px;font-weight:800;letter-spacing:.08em;margin-bottom:8px;text-transform:uppercase}
-.ph img{width:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .5s}
-.ph:hover img{filter:none}
-.ph.c1{grid-column:2/6;margin-top:40px}.ph.c1 img{aspect-ratio:3/4}
-.ph.c2{grid-column:7/12}.ph.c2 img{aspect-ratio:4/3}
-.ph.c3{grid-column:1/4;margin-top:60px}.ph.c3 img{aspect-ratio:1}
-.ph.c4{grid-column:5/10;margin-top:-80px}.ph.c4 img{aspect-ratio:16/10}
-.ph.c5{grid-column:10/13;margin-top:40px}.ph.c5 img{aspect-ratio:3/4}
-.quote{grid-column:7/12;margin-top:-20px;font-family:"Noto Serif KR",serif;font-weight:600;font-size:clamp(20px,2vw,26px);line-height:1.5;letter-spacing:-.02em}
-.quote small{display:block;margin-top:12px;font-family:"Instrument Serif","Noto Serif KR",serif;font-style:italic;font-size:22px;color:var(--limeD)}
-.quote2{grid-column:2/6;margin-top:30px;font-family:"Noto Serif KR",serif;font-weight:600;font-size:clamp(18px,1.7vw,22px);line-height:1.55}
+.cgrid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(200px,19vw,280px);gap:12px}
+/* brick wall: photos are 2 columns wide, text bricks 1 column; row 2 is offset by half a brick */
+.ph{margin:0;position:relative;overflow:hidden;border-radius:6px 20px 6px 6px;background:var(--navy)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .5s,transform .8s}
+.ph:hover img{filter:none;transform:scale(1.03)}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:28px 16px 12px;font-size:13px;font-weight:800;letter-spacing:.04em;color:#fff;background:linear-gradient(transparent,rgba(13,24,48,.75))}
+.ph,.qb{grid-column:span 2}
+.qb{margin:0;grid-column:span 1;border-radius:6px 20px 6px 6px;padding:clamp(18px,2vw,28px);display:flex;flex-direction:column;justify-content:space-between;font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.45}
+.quote{background:var(--navy);color:var(--paper);font-size:clamp(17px,1.6vw,22px)}
+.quote small{display:block;font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--lime)}
+.quote2{background:var(--lime);color:var(--navy);font-size:clamp(16px,1.45vw,20px)}
+.quote2 small{display:block;font-size:13px;font-weight:800;letter-spacing:.08em;opacity:.6}
+@media(hover:none){.ph img{filter:none}}
+@media(min-width:901px) and (max-width:1100px){.quote{font-size:16px}.quote2{font-size:15px}.qb{padding:16px}}
 
 /* on / off */
 .split{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:560px;overflow:hidden;isolation:isolate}
@@ -301,19 +299,20 @@ button{font:inherit;color:inherit}
 .side:hover::after,.side:focus-visible::after{opacity:1}
 .side:hover,.side:focus-visible{color:var(--paper)}
 .side h2{margin:0;line-height:.9}
-.side h2 .s{display:block;font-family:"Instrument Serif","Noto Serif KR",serif;font-weight:400;font-size:clamp(56px,7vw,104px)}
+.side h2 .s{display:block;font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif;font-synthesis:none;font-weight:400;font-size:clamp(42px,5vw,76px)}
 .side h2 .b{display:block;font-weight:900;font-size:clamp(56px,7vw,104px);letter-spacing:-.04em}
 .side p{margin:18px 0 0;max-width:300px;font-size:15px}
 .side .go{margin-top:22px;width:52px;height:52px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-size:20px}
 .side+.side{border-left:1px solid var(--line)}
-.hand{position:absolute;left:50%;top:50%;transform:translate(-62%,-75%) rotate(-12deg);font-family:"Instrument Serif","Noto Serif KR",serif;font-style:italic;color:var(--lime);font-size:clamp(70px,9vw,140px);pointer-events:none;-webkit-text-stroke:1px var(--limeD);z-index:2}
+.hand{position:absolute;left:50%;top:50%;transform:translate(-62%,-75%) rotate(-12deg);font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif;font-synthesis:none;font-weight:400;color:var(--lime);font-size:clamp(70px,9vw,140px);pointer-events:none;-webkit-text-stroke:1px var(--limeD);z-index:2}
 
 /* floors */
 .flo{padding:clamp(80px,10vw,140px) 0;overflow:hidden}
 .fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}
-.fh{margin:0;font-size:clamp(32px,3.9vw,58px);line-height:1.12;font-weight:900;letter-spacing:-.04em}
+.fh{margin:0;font-size:clamp(26px,2.8vw,40px);line-height:1.12;font-weight:900;letter-spacing:-.04em}
 .fh .serif{color:var(--lime);display:block;font-weight:600}
-.fp{color:rgba(242,240,234,.7);margin:20px 0 0;max-width:440px}
+.fp{color:rgba(242,240,234,.7);margin:20px 0 0;max-width:none;font-size:16px;line-height:1.75}
+.fp .nbr{display:none}@media(max-width:1200px){.fp .nbr{display:inline}}
 .flist{margin:36px 0 0;padding:0;list-style:none;border-top:1px solid rgba(242,240,234,.16)}
 .flist button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid rgba(242,240,234,.16);padding:16px 4px;cursor:pointer;color:rgba(242,240,234,.55);transition:color .2s,padding .3s}
 .flist b{font-size:26px;font-weight:900;letter-spacing:-.02em}
@@ -330,7 +329,7 @@ button{font:inherit;color:inherit}
 .hof{padding:clamp(80px,10vw,140px) 0 clamp(60px,8vw,100px);background:#111317;color:var(--paper)}
 .hhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:48px}
 .hhead h2{margin:0;font-size:clamp(46px,6vw,92px);line-height:.92;letter-spacing:-.04em}
-.hhead h2 .s{display:block;color:var(--lime);font-family:"Instrument Serif","Noto Serif KR",serif;font-weight:400;letter-spacing:0}
+.hhead h2 .s{display:block;color:var(--lime);font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif;font-synthesis:none;font-weight:400;letter-spacing:0}
 .hhead h2 .b{display:block;font-weight:900}
 .hhead p{max-width:380px;color:rgba(242,240,234,.65);margin:0;font-size:16px}
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
@@ -346,8 +345,9 @@ button{font:inherit;color:inherit}
 /* partners */
 .par{padding:clamp(80px,10vw,130px) 0}
 .ph2{margin:0 0 36px;font-size:clamp(42px,5.4vw,80px);line-height:.95;letter-spacing:-.04em}
-.ph2 .s{font-family:"Instrument Serif","Noto Serif KR",serif;font-weight:400}
+.ph2 .s{font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif;font-synthesis:none;font-weight:400;}
 .ph2 .b{font-weight:900}
+.ph2 .s.en{display:block;margin-top:14px;font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;font-weight:700;font-size:clamp(15px,1.3vw,19px);line-height:1.3;letter-spacing:.01em;opacity:.55}
 .plist{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:clamp(22px,2.6vw,36px);font-weight:800;letter-spacing:-.02em;line-height:1.35}
 .plist span{color:rgba(20,26,36,.3);transition:color .2s}
 .plist span:hover,.plist span.hi{color:var(--ink)}
@@ -362,7 +362,7 @@ button{font:inherit;color:inherit}
 .end{position:relative;text-align:center;font-size:clamp(46px,7.4vw,112px);line-height:1.02;letter-spacing:-.045em;margin:0;padding-bottom:clamp(34px,4vw,56px)}
 .end .ek{display:block;margin-bottom:22px;font-size:12px;font-weight:800;letter-spacing:.2em;color:rgba(242,240,234,.55)}
 .end .b{font-weight:900}
-.end .s{font-family:"Noto Serif KR",serif;font-weight:600;color:var(--lime)}
+.end .s{font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif;font-synthesis:none;font-weight:400;color:var(--lime)}
 .end svg{position:absolute;left:50%;bottom:0;width:min(46vw,440px);height:auto;transform:translateX(-50%);overflow:visible;pointer-events:none}
 .end svg path{fill:none;stroke:var(--lime);stroke-width:5;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 2s ease .3s}
 .end.in svg path{stroke-dashoffset:0}
@@ -378,10 +378,8 @@ button{font:inherit;color:inherit}
 .rv.in{opacity:1;transform:none}
 
 @media(max-width:900px){
-  .cgrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-  .ph.c1{grid-column:1/4;margin-top:0}.ph.c2{grid-column:4/7;margin-top:60px}
-  .ph.c3{grid-column:1/3;margin-top:0}.ph.c4{grid-column:3/7;margin-top:0}.ph.c5{grid-column:4/7;margin-top:0}
-  .quote{grid-column:1/7;margin-top:0}.quote2{grid-column:1/4;margin-top:0}
+  .cgrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}
+  .ph{grid-column:1/-1;aspect-ratio:2/1}.qb{grid-column:1/-1;gap:18px}
   .split{grid-template-columns:1fr}.side+.side{border-left:0;border-top:1px solid var(--line)}
   .side{min-height:380px}
   .side img{opacity:.9;transform:none}.side::after{opacity:1}.side{color:var(--paper)}
@@ -456,7 +454,7 @@ body.clean .swap::after{display:none}
 .h3t{left:50%;bottom:7vh;transform:translateX(-50%);text-align:center;pointer-events:none;width:min(92vw,900px)}
 .h3t .k{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--mut)}
 .h3t .h{margin:8px 0 0;font-size:clamp(26px,3.5vw,48px);line-height:1.1;font-weight:900;letter-spacing:-.04em;color:var(--navy)}
-.h3t .h em{font-family:"Instrument Serif","Noto Serif KR",serif;font-weight:400;letter-spacing:0}
+.h3t .h em{font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif;font-synthesis:none;font-weight:400;letter-spacing:0}
 .h3t .h u{text-decoration:none;background:linear-gradient(transparent 62%,var(--lime) 62%,var(--lime) 92%,transparent 92%)}
 .h3b{left:0;right:0;bottom:clamp(20px,3.5vh,36px);display:flex;justify-content:center;align-items:center;padding:18px max(2vw,16px);font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--mut);pointer-events:none}
 .h3b .zg{position:absolute;right:max(2vw,16px);pointer-events:auto}
@@ -580,7 +578,7 @@ body.clean .swap::after{display:none}
 .xtlw{padding:clamp(80px,10vw,130px) 0;background:var(--navy);color:var(--paper)}
 .xhd{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:end}
 .xhd h2{margin:0;line-height:1.08}.xhd h2 .b{display:block;font-size:clamp(34px,4.2vw,58px);font-weight:900;letter-spacing:-.04em}
-.xhd h2 .s{display:block;margin-top:6px;font-family:"Instrument Serif","Noto Serif KR",serif;font-weight:400;font-style:italic;font-size:clamp(28px,3vw,42px);color:var(--lime)}
+.xhd h2 .s{display:block;margin-top:6px;font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif;font-synthesis:none;font-weight:400;font-size:clamp(28px,3vw,42px);color:var(--lime)}
 .xhd p{margin:0;max-width:420px;color:rgba(242,240,234,.78)}
 .xflow{--p:0;position:relative;list-style:none;margin:clamp(48px,6vw,80px) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
 .xflow::before,.xflow::after{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:rgba(242,240,234,.18)}
@@ -654,7 +652,7 @@ body.clean .swap::after{display:none}
 .ceo p.em i{font-style:normal;font-weight:700;letter-spacing:-.01em}
 .ceo p.em b{font-weight:800;background:linear-gradient(transparent 62%,var(--lime) 62%,var(--lime) 90%,transparent 90%)}
 .ceo .sign{display:flex;align-items:baseline;gap:12px;margin-top:22px;color:var(--ink)}
-.ceo .sign span{font-size:14px;color:var(--mut)}.ceo .sign b{font-family:"Noto Serif KR",serif;font-size:26px;font-weight:900}
+.ceo .sign span{font-size:14px;color:var(--mut)}.ceo .sign b{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;font-size:26px;font-weight:900}
 .ceo p{text-wrap:pretty}@media(max-width:720px){.ceo br.d{display:none}}
 .xtl{margin:16px 0 clamp(36px,5vw,64px);font-size:clamp(19px,2.1vw,26px);font-weight:700;letter-spacing:-.02em;color:var(--ink);display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
 .xtl b{font-weight:900;background:linear-gradient(transparent 58%,var(--lime) 58%,var(--lime) 92%,transparent 92%)}
@@ -666,6 +664,7 @@ body.clean .swap::after{display:none}
 .cofacts .nums{display:flex;gap:10px;border:0;padding-top:18px}
 .cofacts .nums span{flex:1;padding:14px;border-radius:12px;background:var(--navy);color:var(--paper);font-size:12px;font-weight:700}
 .cofacts .nums b{display:block;margin-bottom:6px;color:var(--lime);font-size:30px;font-weight:900;letter-spacing:-.03em;line-height:1.1}
+.cofacts .nums b span{flex:none;padding:0;border-radius:0;background:none;color:inherit;font-size:inherit;font-weight:inherit;font-variant-numeric:tabular-nums}
 .nums b small{margin-left:2px;font-size:15px;font-weight:800;letter-spacing:0}
 .hist{margin-top:clamp(60px,8vw,110px);background:var(--navy);color:var(--paper);border-radius:6px 28px 6px 6px;padding:clamp(28px,4vw,56px)}
 .hhd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
@@ -695,9 +694,9 @@ body.clean .swap::after{display:none}
 .flow li{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:800;color:var(--paper)}
 .flow li::before{counter-increment:fl;content:counter(fl,decimal-leading-zero);font-size:12px;color:var(--lime)}
 .flow li:not(:last-child)::after{content:"→";margin-left:4px;color:rgba(242,240,234,.4)}
-.onebd{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
-.onebd b,.onebd span{padding:6px 14px;border-radius:999px;font-size:12px;font-weight:900;letter-spacing:.1em;border:1.5px solid rgba(242,240,234,.4);color:var(--paper)}
-.onebd b{background:var(--lime);color:var(--navy);border-color:var(--lime)}
+.onebd{display:flex;flex-direction:column;gap:0;margin:26px 0 0;font-family:Anton,"Pretendard Variable",Pretendard,sans-serif;font-weight:400;font-size:clamp(38px,4.6vw,64px);line-height:.98;letter-spacing:.01em;text-transform:uppercase;color:var(--paper)}
+.onebd span{display:block}
+.onebd em{font-style:normal;color:var(--lime)}
 .dfl{font-size:22px!important}
 
 /* logo wall */
@@ -710,35 +709,40 @@ body.clean .swap::after{display:none}
 .lt figcaption{font-size:12.5px;font-weight:700;letter-spacing:-.01em;color:#5b6272;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;transition:color .2s}
 .lt:hover{border-color:var(--navy)}.lt:hover figcaption{color:var(--navy)}
 #parh .b,#parh .s{display:inline-block;will-change:transform}
+#parh .s.en{display:inline-block;margin:0;font-size:inherit;line-height:inherit;font-weight:300;letter-spacing:-.03em;opacity:.4}
 .pnames{margin:64px 0 0;max-width:1180px;font-size:clamp(26px,3.7vw,54px);font-weight:800;line-height:1.3;letter-spacing:-.035em;cursor:default}
 .pn{--l:0;--c:0;display:inline-block;color:#c9c6bd;color:color-mix(in srgb,#00113E calc(var(--l)*100%),#cfccc3);transform:translateY(calc(var(--c)*-12px)) rotate(calc(var(--c)*-2deg));background:linear-gradient(#D4F25A,#D4F25A) 0 86%/calc(var(--c)*100%) 32% no-repeat;white-space:nowrap}
 .pw{white-space:nowrap}
 .pnames .sep{font-style:normal;font-weight:300;color:#cfccc3;margin:0 .26em}
 @media(prefers-reduced-motion:reduce){.pn{--l:1!important;transform:none!important}}
 @media(hover:none){.lt img{filter:none;opacity:1}}
-/*MICRO-UX v1 — @thedesignely 레퍼런스: 누름 반응·글자 롤·슬라이딩 표시*/
-.cta{position:relative;overflow:hidden;transition:transform .16s cubic-bezier(.23,1,.32,1),box-shadow .24s}
-.cta .rl{display:block;height:1.3em;line-height:1.3em;overflow:hidden}
-.cta .rl>span{display:block;text-shadow:0 1.3em 0 currentColor;transition:transform .38s cubic-bezier(.23,1,.32,1)}
-@media(hover:hover) and (pointer:fine){.cta:hover .rl>span{transform:translateY(-1.3em)}.cta:hover{box-shadow:0 6px 18px -8px rgba(13,24,48,.45)}}
-.cta:active{transform:scale(.96)}
-.tn{position:relative}
-.tn a{position:relative;z-index:1;transition:background .15s ease,color .25s ease,transform .16s cubic-bezier(.23,1,.32,1)}
-.tn a:active{transform:scale(.95)}
-.tn .tnk{position:absolute;left:0;top:4px;height:36px;width:0;border-radius:8px;background:var(--navy);opacity:0;z-index:0;pointer-events:none;transition:transform .42s cubic-bezier(.23,1,.32,1),width .42s cubic-bezier(.23,1,.32,1),opacity .2s,background .25s}
-.tn.has-k a[aria-current="true"]{background:transparent}
-.top.dark .tn .tnk{background:var(--lime)}
-.h3f button::before{transform:translateX(6px);transition:opacity .2s,transform .32s cubic-bezier(.23,1,.32,1)}
-.h3f button[aria-pressed=true]::before{transform:none}
-.h3f button small{display:inline-block;transition:transform .3s cubic-bezier(.23,1,.32,1),color .2s}
-.h3f button[aria-pressed=true] small{color:var(--ink);animation:mxBump .42s cubic-bezier(.23,1,.32,1)}
-.h3f button:active{transform:translateX(-2px)}
-@keyframes mxBump{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
-.zg[aria-checked=true] .zs{animation:mxRing .6s cubic-bezier(.23,1,.32,1)}
-@keyframes mxRing{0%{box-shadow:0 0 0 0 rgba(212,242,90,.7)}100%{box-shadow:0 0 0 3px rgba(212,242,90,.35)}}
-.zg:active .zs{transform:scale(.96)}.zg .zs{transition:background .24s cubic-bezier(.23,1,.32,1),border-color .24s,transform .16s}
-@media(prefers-reduced-motion:reduce){.cta .rl>span,.tn .tnk,.h3f button::before{transition:none}.h3f button[aria-pressed=true] small,.zg[aria-checked=true] .zs{animation:none}.cta:active,.tn a:active,.zg:active .zs{transform:none}}
-/*MICRO-UX-END*/
+
+/* ===== motion pack (2026-12-19): floors pin · counters · clip reveal · gallery stagger · big footer ===== */
+.flo-st{position:relative}
+.fstep{position:absolute;left:0;bottom:-34px;display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:rgba(242,240,234,.55);letter-spacing:.04em}
+.fstep b{color:var(--lime);font-weight:900}
+.fstep i{display:block;width:120px;height:2px;margin-left:10px;background:rgba(242,240,234,.18);position:relative;overflow:hidden}
+.fstep i::after{content:"";position:absolute;inset:0;transform-origin:left;transform:scaleX(var(--fp,0));background:var(--lime)}
+.mo .flow li{opacity:.32;transition:opacity .4s}
+.mo .flow li.on{opacity:1}
+.mo .flow li.on:last-of-type,.mo .flow li.on:nth-child(6){color:var(--lime)}
+@media (min-width:901px) and (min-height:620px){
+ .flo.pin{height:320vh;padding:0;overflow:clip}
+ .flo.pin .flo-st{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
+ .flo.pin .flo-st>.wrap{width:100%}
+}
+.mo .cgrid .ph{clip-path:inset(100% 0 0 0 round 6px 20px 6px 6px);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1) var(--d,0s)}
+.mo .cgrid .ph img{transform:scale(1.18);transition:transform 1.6s cubic-bezier(.2,.7,.2,1) var(--d,0s),filter .5s}
+.mo .cgrid .ph.in{clip-path:inset(0 0 0 0 round 6px 20px 6px 6px)}
+.mo .cgrid .ph.in img{transform:none}
+@keyframes dIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.dcards button{animation:dIn .6s cubic-bezier(.2,.7,.2,1) both}
+.dcards button:nth-child(2){animation-delay:.06s}.dcards button:nth-child(3){animation-delay:.12s}.dcards button:nth-child(4){animation-delay:.18s}.dcards button:nth-child(5){animation-delay:.24s}.dcards button:nth-child(6){animation-delay:.3s}.dcards button:nth-child(n+7){animation-delay:.36s}
+.flogo{margin:72px 0 22px;overflow:hidden}
+.flogo svg{width:100%;height:auto;max-height:none}
+.mo .flogo svg{transform:translateY(105%);transition:transform 1.2s cubic-bezier(.7,0,.2,1)}
+.mo .flogo.in svg{transform:none}
+@media (prefers-reduced-motion:reduce){.mo .cgrid .ph,.mo .cgrid .ph img,.mo .flogo svg{clip-path:none;transform:none;transition:none}.dcards button{animation:none}}
 </style>
 <link rel="icon" href="img/ci/willingto_symbol.svg" type="image/svg+xml"></head>
 <body>
@@ -748,7 +752,7 @@ body.clean .swap::after{display:none}
   <a class="lg" href="#home" aria-label="윌링투 홈"><svg class="lgsvg" viewBox="222.70 242.08 379.37 47.80" role="img" aria-label="WILLINGTO"><g fill="currentColor"><path class="wl" style="--i:0" d="M 282.683594 284.8125 L 295.527344 242.238281 L 286.40625 242.238281 L 275.125 279.339844 L 266.226562 246.957031 C 265.3125 243.859375 264.949219 242.628906 264.839844 242.082031 L 253.449219 242.082031 C 253.316406 242.5 252.011719 246.941406 252.011719 246.976562 L 243.089844 279.339844 L 231.816406 242.238281 L 222.703125 242.238281 L 235.507812 284.8125 C 236.542969 288.089844 238.980469 289.753906 242.796875 289.753906 C 246.730469 289.753906 249.195312 288.117188 250.078125 284.84375 L 258.953125 251.835938 L 268.167969 284.84375 C 269.019531 288.117188 271.457031 289.753906 275.398438 289.753906 C 279.191406 289.753906 281.664062 288.089844 282.683594 284.8125 "/><path class="wl" style="--i:1" d="M 302.15625 242.308594 L 311.027344 242.308594 L 311.027344 289.335938 L 302.15625 289.335938 Z M 302.15625 242.308594 "/><path class="wl" style="--i:2" d="M 351.808594 289.335938 L 351.808594 282.96875 L 330.890625 282.96875 C 326.929688 282.96875 326.496094 280.457031 326.496094 279.371094 L 326.496094 242.390625 L 317.660156 242.390625 L 317.660156 278.539062 C 317.660156 282.054688 318.46875 284.65625 320.050781 286.316406 C 321.664062 287.976562 324.523438 288.984375 328.683594 289.28125 C 328.890625 289.332031 329.117188 289.335938 329.390625 289.335938 Z "/><path class="wl" style="--i:3" d="M 392.617188 289.335938 L 392.617188 282.96875 L 371.6875 282.96875 C 367.738281 282.96875 367.289062 280.457031 367.289062 279.371094 L 367.289062 242.390625 L 358.449219 242.390625 L 358.449219 278.539062 C 358.449219 282.054688 359.253906 284.65625 360.84375 286.316406 C 362.441406 287.976562 365.308594 288.984375 369.460938 289.28125 C 369.671875 289.332031 369.910156 289.335938 370.179688 289.335938 Z "/><path class="wl" style="--i:4" d="M 408.089844 242.390625 L 399.25 242.390625 L 399.25 289.335938 L 408.089844 289.335938 Z "/><path class="wl" style="--i:5" d="M 449.257812 242.675781 L 449.257812 280.511719 L 429.320312 247.492188 C 428.125 245.492188 427.238281 244.234375 426.632812 243.699219 C 425.605469 242.792969 424.125 242.34375 422.199219 242.285156 L 422.199219 242.238281 L 414.730469 242.238281 L 414.730469 289.253906 L 422.980469 289.253906 L 422.980469 251.53125 L 443.089844 284.59375 C 444.316406 286.679688 445.191406 287.964844 445.683594 288.394531 C 446.820312 289.378906 448.390625 289.886719 450.460938 289.886719 L 457.511719 289.886719 L 457.511719 242.675781 Z "/><path class="wl" style="--i:6" d="M 493.4375 265.136719 L 485.324219 271.78125 L 497.847656 271.917969 C 498.644531 271.945312 499.054688 272.269531 499.050781 272.929688 L 498.976562 279.644531 C 498.964844 280.574219 498.550781 281.375 497.738281 281.996094 C 496.878906 282.652344 495.914062 282.957031 494.777344 282.945312 L 476.683594 282.746094 C 475.488281 282.734375 474.484375 282.390625 473.691406 281.714844 C 472.917969 281.023438 472.535156 280.246094 472.546875 279.355469 L 472.839844 252.507812 C 472.847656 251.617188 473.246094 250.832031 474.035156 250.171875 C 474.839844 249.519531 475.855469 249.179688 477.050781 249.191406 L 506.140625 249.507812 L 506.214844 242.792969 L 477.125 242.476562 C 475.34375 242.457031 473.699219 242.707031 472.15625 243.238281 C 470.613281 243.75 469.25 244.457031 468.085938 245.332031 C 466.902344 246.222656 465.976562 247.269531 465.304688 248.511719 C 464.648438 249.71875 464.304688 251.023438 464.289062 252.414062 L 463.996094 279.265625 C 463.980469 280.636719 464.296875 281.953125 464.925781 283.191406 C 465.574219 284.429688 466.472656 285.496094 467.636719 286.414062 C 468.78125 287.3125 470.132812 288.054688 471.664062 288.601562 C 473.195312 289.160156 474.832031 289.441406 476.613281 289.460938 L 494.703125 289.660156 C 496.460938 289.679688 498.101562 289.433594 499.652344 288.90625 C 501.203125 288.390625 502.527344 287.679688 503.679688 286.804688 C 504.832031 285.910156 505.757812 284.867188 506.460938 283.644531 C 507.144531 282.421875 507.503906 281.113281 507.515625 279.738281 L 507.675781 265.292969 Z "/><path class="wl" style="--i:7" d="M 537.4414 289.3359 L 537.4414 250.7656 C 537.4414 249.5703 538.2773 248.7617 539.5156 248.7617 L 551.8984 248.7617 L 551.8984 242.3906 L 514.1328 242.3906 L 514.1328 248.7617 L 526.4961 248.7617 C 527.7383 248.7617 528.5898 249.5703 528.5898 250.7656 L 528.5898 289.3359 Z "/><path class="wl" style="--i:8" d="M 592.2539 249.082 C 593.1016 249.082 593.2734 249.4219 593.2734 250.082 L 593.2734 279.0234 C 593.2734 279.9531 592.8633 280.7344 592.0273 281.3789 C 591.2188 282.0352 590.2031 282.3477 589 282.3477 L 571.9062 282.3477 C 570.6992 282.3477 569.6875 282.0352 568.8672 281.3789 C 568.0234 280.7344 567.6484 279.9531 567.6484 279.0234 L 567.6484 252.4141 C 567.6484 251.4766 568.0234 250.6953 568.8672 250.043 C 569.6875 249.4141 570.6992 249.082 571.9062 249.082 Z M 571.3398 242.4297 C 569.5742 242.4297 567.918 242.707 566.3477 243.2344 C 564.7852 243.7656 563.4375 244.4805 562.3008 245.3555 C 561.1562 246.2383 560.2461 247.2969 559.5664 248.5156 C 558.8945 249.7422 558.5547 251.0352 558.5547 252.4141 L 558.5547 279.0234 C 558.5547 280.3906 558.8945 281.6953 559.5664 282.9062 C 560.2461 284.1367 561.1562 285.1797 562.3008 286.0742 C 563.4375 286.9648 564.7852 287.668 566.3477 288.2031 C 567.918 288.7344 569.5742 288.9961 571.3398 288.9961 L 589.2461 288.9961 C 591.0273 288.9961 592.6875 288.7344 594.2617 288.2031 C 595.8203 287.668 597.1758 286.9648 598.3164 286.0742 C 599.457 285.1797 600.375 284.1367 601.0312 282.9062 C 601.707 281.6953 602.0742 280.3906 602.0742 279.0234 L 602.0742 243.4336 C 602.0742 242.7812 601.6367 242.4297 600.7852 242.4297 Z "/></g></svg></a>
   <div class="tr">
     <nav class="tn" aria-label="빠른 메뉴"><a href="#company">About</a><a href="#xtl">XTL</a><a href="#divisions">Business</a><a href="#work">Works</a></nav>
-    <a class="cta" href="#location"><span class="rl"><span>Contact</span></span></a>
+    <a class="cta" href="#location">Contact</a>
     <button class="mb" id="mb" aria-expanded="false" aria-controls="drawer" aria-label="메뉴 열기"><i></i></button>
   </div>
 </header>
@@ -833,33 +837,35 @@ body.clean .swap::after{display:none}
 <section class="col" aria-label="현장 사진">
   <svg class="topo" id="topo3" viewBox="0 0 1440 1200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
   <div class="wrap cgrid">
-    <figure class="ph swapf c1 rv"><figcaption>FIFA U-20 월드컵, 2017</figcaption><img src="img/u20.webp" alt="FIFA U-20 월드컵 경기장 환경장식" loading="lazy"></figure>
-    <figure class="ph swapf c2 rv"><figcaption>넷플릭스 팝업 스토어</figcaption><img src="img/cx.webp" alt="넷플릭스 팝업 스토어 체험 현장" loading="lazy"></figure>
-    <p class="quote rv">“시작한 곳보다, 거기서 얼마나 나아가느냐가 중요합니다.”<small>— WILLINGTO</small></p>
-    <figure class="ph swapf c3 rv"><figcaption>KPGA 선수권대회</figcaption><img src="img/golf.webp" alt="KPGA 선수권대회 현장" loading="lazy" style="object-position:70% 100%"></figure>
-    <figure class="ph swapf c4 rv"><figcaption>서울 3쿠션 월드컵, 2022</figcaption><img src="img/bill.webp" alt="3쿠션 월드컵 경기장" loading="lazy"></figure>
-    <figure class="ph swapf c5 rv"><figcaption>JENNIFEROOM 팝업</figcaption><img src="img/jennie.webp" alt="JENNIFEROOM 팝업 스토어 제작 현장" loading="lazy"></figure>
-    <p class="quote2 rv">디자인연구소와 출력실, 파주 공장을 직접 운영합니다. 도면을 그린 팀이 직접 만들고 세우고, 행사가 끝나면 걷어 옵니다.</p>
+    <figure class="ph swapf rv"><figcaption>EAFF 동아시안컵</figcaption><img src="img/eaff.webp" alt="EAFF 동아시안컵 경기장 현장" loading="lazy"></figure>
+    <figure class="ph swapf rv"><figcaption>넷플릭스 팝업 스토어</figcaption><img src="img/cx.webp" alt="넷플릭스 팝업 스토어 체험 현장" loading="lazy"></figure>
+    <p class="qb quote rv"><span>“2003년 첫 A매치부터<br>지금까지,<br>현장을 떠난 적이<br>없습니다.”</span><small>— WILLINGTO</small></p>
+    <figure class="ph swapf rv"><figcaption>서울 3쿠션 월드컵, 2022</figcaption><img src="img/bill.webp" alt="3쿠션 월드컵 경기장" loading="lazy"></figure>
+    <p class="qb quote2 rv"><span>디자인 기획과 출력부터<br>파주 공장 생산 후<br>설치와 철거까지,<br>하나의 팀으로<br>직접 만들고<br>직접 세웁니다.</span><small>직접 기획 · 직접 제작</small></p>
+    <figure class="ph swapf rv"><figcaption>LG G5 Day Barcelona</figcaption><img src="img/hero.webp" alt="LG G5 런칭 행사 무대" loading="lazy"></figure>
+    <figure class="ph swapf rv"><figcaption>KFA 레전드 플레이그라운드</figcaption><img src="img/c/gx.webp" alt="KFA 레전드 플레이그라운드 경기장 잔디 현장" loading="lazy"></figure>
   </div>
 </section>
 
 <section class="dk flo" id="floors">
+ <div class="flo-st">
   <svg class="topo" id="topo4" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
   <div class="wrap fgrid">
     <div class="rv">
-      <h2 class="fh">기획부터 실행, 제작까지<span class="serif">종합 BTL 솔루션, 윌링투</span></h2>
-      <p class="fp">기획, 디자인, 제작, 운영 담당자가 같은 건물에서 일합니다. 업체를 여러 곳 찾아다닐 필요 없이 윌링투에 한 번 연락하시면 됩니다.</p>
+      <h2 class="fh">기획부터 실행, 제작까지<span class="serif">종합 XTL 대행사 윌링투</span></h2>
+      <p class="fp">기획·디자인·제작·운영 전문 인력이<br class="nbr"> 한 건물에서 협업합니다.<br>첫 미팅부터 현장 철거까지,<br>하나의 창구로 책임지고 완수합니다.</p>
       <ol class="flow" aria-label="원스톱 진행 과정"><li>기획</li><li>디자인</li><li>제작</li><li>설치</li><li>운영</li><li>철거</li></ol>
-      <p class="onebd"><b>ONE BUILDING</b><span>ONE TEAM</span><span>ONE STOP</span></p>
+      <p class="onebd" aria-label="One building, one team, one stop"><span><em>ONE</em> BUILDING</span><span><em>ONE</em> TEAM</span><span><em>ONE</em> STOP</span></p>
       <ul class="flist" id="flist"></ul>
     </div>
-    <div class="stack rv"><img src="img/floors.webp" alt="층별로 분리한 윌링투 사옥 모형" loading="lazy"><span class="mk" id="mk" data-l="SX"></span></div>
+    <div class="stack rv"><img src="img/floors.webp" alt="층별로 분리한 윌링투 사옥 모형" loading="lazy"><span class="mk" id="mk" data-l="SX"></span><span class="fstep" id="fstep" aria-hidden="true"><b>01</b> / 04<i></i></span></div>
   </div>
+ </div>
 </section>
 
 <section class="divs" id="divisions" aria-label="사업부">
   <div class="wrap">
-    <div class="dhead rv"><h2 class="ph2"><span class="b">사업부</span> <span class="s">One building, one team</span></h2></div>
+    <div class="dhead rv"><h2 class="ph2"><span class="b">사업부</span> <span class="s en">One building, one team</span></h2></div>
     <div class="dgrid">
       <nav class="dtabs" id="dtabs" aria-label="사업부 선택"></nav>
       <div class="dbody" id="dbody" aria-live="polite"></div>
@@ -880,7 +886,7 @@ body.clean .swap::after{display:none}
 
 <section class="par" id="partners">
   <div class="wrap">
-    <h2 class="ph2 rv" id="parh"><span class="b">파트너</span> <span class="s">Partners &amp; clients</span></h2>
+    <h2 class="ph2 rv" id="parh"><span class="b">파트너</span> <span class="s en">Partners &amp; clients</span></h2>
     <div class="lwall rv" id="lwall" aria-label="함께한 협회, 대회, 브랜드"><div class="lrow" data-d="1"></div><div class="lrow" data-d="-1"></div></div>
     <p class="pnames" id="pnames" aria-label="함께한 협회, 대회, 브랜드 목록"></p>
     
@@ -1180,7 +1186,7 @@ body.clean .swap::after{display:none}
 </g></svg><figcaption><b>WILLINGTO HQ</b>광흥창역 4번 출구에서 독막로를 따라 동쪽으로 걷다가, 신수로에서 오른쪽으로 꺾으면 바로입니다. <small>© OpenStreetMap contributors</small></figcaption></figure>
       <div class="lcards">
         <article class="lc rv"><span class="tag">HEADQUARTERS</span><h3>윌링투 본사</h3><p class="ad">서울 마포구 신수로 62-4</p>
-          <dl><div><dt>대중교통</dt><dd><b>6호선 광흥창역 4번 출구</b>에서 도보 약 2분(130m)<br>6호선 대흥역에서는 독막로 따라 약 10분</dd></div><div><dt>주차</dt><dd>방문 전 연락 주시면 안내해 드립니다.</dd></div><div><dt>전화</dt><dd><span style="white-space:nowrap">02-3445-1100</span></dd></div></dl>
+          <dl><div><dt>대중교통</dt><dd><b>6호선 광흥창역 4번 출구</b>에서 도보 약 2분(130m)<br>6호선 대흥역에서는 독막로를 따라 약 10분</dd></div><div><dt>주차</dt><dd>방문 전 연락 주시면 안내해 드립니다.</dd></div><div><dt>전화</dt><dd><span style="white-space:nowrap">02-3445-1100</span></dd></div></dl>
           <div class="lb2"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%8B%A0%EC%88%98%EB%A1%9C%2062-4" target="_blank" rel="noopener">네이버 지도 ↗</a><a href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%8B%A0%EC%88%98%EB%A1%9C%2062-4" target="_blank" rel="noopener">카카오맵 ↗</a></div></article>
         <article class="lc rv"><span class="tag">FACTORY</span><h3>파주 제작 공장</h3><p class="ad">경기도 파주시 탄현면 금승리 445-29</p>
           <dl><div><dt>역할</dt><dd>디자인연구소, 출력·제작실, 현장 구조물 제작</dd></div></dl>
@@ -1198,7 +1204,6 @@ body.clean .swap::after{display:none}
     <h2 class="end rv"><small class="ek">XTL · EXPERIENCE THROUGH THE LINE</small><span class="b">경험을 넘어 영감으로,</span><br><span class="s">모든 선을 꿰뚫다.</span>
       <svg viewBox="0 0 560 44" aria-hidden="true"><path d="M12 28 C 120 8, 250 6, 360 16 C 440 23, 500 30, 548 14"/></svg></h2>
     <form class="form" id="form" novalidate>
-      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <div><label for="f-name">이름<span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" autocomplete="name" required></div>
       <div><label for="f-co">회사·기관<span class="req" aria-hidden="true">*</span></label><input id="f-co" name="company" autocomplete="organization" required></div>
       <div><label for="f-tel">연락처<span class="req" aria-hidden="true">*</span></label><input id="f-tel" name="tel" type="tel" autocomplete="tel" placeholder="010-0000-0000" required></div>
@@ -1348,7 +1353,7 @@ const W=[
  ["b14x2", "EAFF 동아시안컵", "SX", "2019", "경기 운영 대행: 브랜딩, 광고보드, 이벤트."],
  ["b22x1", "스마트스코어 아마추어 골프리그 최종전", "SX", "", "대회 운영: 운영, 디자인, 브랜딩."],
  ["b42x0", "LG INDIA PRM Conference 2017", "EX", "", "행사 기획·연출, 브랜딩."],
- ["b14x3", "PEACE CUP SUWON", "SX", "2012", "운영대행 총괄: 경기, 브랜딩, 프로모션, 이벤트."],
+ ["b14x3", "PEACE CUP SUWON", "SX", "2012", "운영 대행 총괄: 경기, 브랜딩, 프로모션, 이벤트."],
  ["b22x2", "유원골프재단배 키다리아저씨 골프대회", "SX", "", "브랜딩."],
  ["b42x1", "LG Information Display Tech Seminar 2015~2016", "EX", "", "행사 기획·연출, 브랜딩."],
  ["b15x0", "맨체스터 Utd 아시아투어", "SX", "2009", "브랜딩 운영 총괄."],
@@ -1363,7 +1368,7 @@ const W=[
  ["b15x3", "쿠팡플레이시리즈 (토트넘·세비야·AT마드리드·맨시티·PSG)", "SX", "", "운영 대행: 운영, 브랜딩, 프로모션, 디자인."],
  ["b23x2", "KPGA 챔피언스투어", "SX", "", "브랜딩."],
  ["b44x0", "제3회 전국중소기업인 골프대회", "EX", "", "행사 기획·연출, 브랜딩."],
- ["b16x0", "KFA 풋볼페스티벌 서울 (2002 월드컵 20주년)", "SX", "2022", "행사 기획운영 총괄."],
+ ["b16x0", "KFA 풋볼페스티벌 서울 (2002 월드컵 20주년)", "SX", "2022", "행사 기획·운영 총괄."],
  ["b23x3", "KPGA 챌린지투어", "SX", "", "브랜딩."],
  ["b44x1", "축구종합센터 건립기금 펀딩 캠페인", "EX", "2024", "행사 기획·연출, 브랜딩."],
  ["b16x2", "KFA 퓨처팀 전지훈련", "SX", "", "행사 운영 총괄."],
@@ -1414,13 +1419,13 @@ const wp=$('wp');
 /* divisions */
 const DIVS=[
  {k:'SX',f:'4F',n:'스포츠 사업본부',en:'SPORTS EXPERIENCE',lead:`국가대표의 현장에서 ${YRS}년.`,
-  body:'2003년 대한축구협회 일로 시작한 사업본부입니다. A매치, 월드컵, 올림픽, KPGA 대회의 경기 운영과 광고판, 장식물을 맡고 있습니다.',
+  body:'2003년 대한축구협회 협력으로 시작한 사업본부입니다. A매치, 월드컵, 올림픽, KPGA 대회의 경기 운영과 광고판, 장식물을 맡고 있습니다.',
   svc:['대회 운영·경기 진행','경기장 브랜딩·환경장식','스폰서 광고 대행','경기 연출·관중 이벤트']},
  {k:'EX',f:'3F',n:'이벤트 사업본부',en:'EVENT EXPERIENCE',lead:'런칭 행사, 처음부터 끝까지 맡습니다.',
-  body:'LG 바르셀로나 런칭, 삼성 멤버스 행사, 포럼과 시상식을 해 왔습니다. 기획한 팀이 리허설과 당일 운영까지 그대로 갑니다.',
+  body:'LG 바르셀로나 런칭, 삼성 멤버스 행사, 포럼과 시상식을 해 왔습니다. 기획한 팀이 리허설과 당일 운영까지 그대로 맡습니다.',
   svc:['제품 런칭·쇼케이스','고객·VIP 초청 행사','포럼·컨퍼런스 운영','시상식·기념 행사']},
  {k:'GX',f:'2F',n:'그린 사업부',en:'GREEN EXPERIENCE',lead:'경기장의 바닥부터 만듭니다.',
-  body:'축구장과 생활체육 시설에 천연·인조 잔디를 깔고 관리합니다. 대회 전날 그라운드 상태가 걱정되면 저희 팀이 현장에 나가 있습니다.',
+  body:'축구장과 생활체육 시설에 천연·인조 잔디를 깔고 관리합니다. 대회 전날 그라운드 상태가 걱정될 때, 저희 팀은 이미 현장에 나가 있습니다.',
   svc:['천연·인조 잔디 조성','경기장 그라운드 관리','이벤트용 임시 필드 설치','스포츠 공간 유지보수']},
  {k:'CX',f:'5F',n:'크리에이티브 사업본부',en:'CREATIVE EXPERIENCE',lead:'디자인하고, 직접 만듭니다.',
   body:'팝업 스토어와 전시 공간을 디자인합니다. 출력과 구조물은 파주 공장에서 직접 만들고, 설치와 철거도 같은 팀이 합니다.',
@@ -1531,18 +1536,33 @@ new THREE.GLTFLoader(loadMgr).load('hq.json',g=>{
 const helix=new THREE.Group();scene.add(helix);
 const texL=new THREE.TextureLoader(loadMgr);
 const R=8.2,PER=10,DY=.5,LS=3.4,SS=LS*9/16; /* 40 photos: 10 per turn, tight spacing so the helix reads full */
-function roundMask(w,h,r){const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle='#000';x.fillRect(0,0,w,h);x.fillStyle='#fff';x.beginPath();
-  if(x.roundRect)x.roundRect(2,2,w-4,h-4,r);else{x.moveTo(r,2);x.arcTo(w-2,2,w-2,h-2,r);x.arcTo(w-2,h-2,2,h-2,r);x.arcTo(2,h-2,2,2,r);x.arcTo(2,2,w-2,2,r);x.closePath()}
-  x.fill();const t=new THREE.CanvasTexture(c);t.anisotropy=4;return t}
-const maskL=roundMask(640,360,34),maskP=roundMask(360,640,34);
+/* glass frame: photo sits inside a frosted glass pane with a light rim and sheen (ref: floating glass cards) */
+function rr(x,X,Y,w,h,r){x.beginPath();if(x.roundRect)x.roundRect(X,Y,w,h,r);else{x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()}}
+const GP=26,GR=40,GIR=22;
+function glassSize(pt){const W0=pt?540:820,iw=W0-GP*2,ih=Math.round(pt?iw*16/9:iw*9/16);return{W:W0,H:ih+GP*2,iw,ih}}
+function paintGlass(c,img,w,pt){const x=c.getContext('2d'),{W,H,iw,ih}=glassSize(pt);x.clearRect(0,0,W,H);
+  /* glass body */
+  rr(x,3,3,W-6,H-6,GR);const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'rgba(255,255,255,.62)');g.addColorStop(.45,'rgba(236,242,255,.34)');g.addColorStop(1,'rgba(214,226,250,.46)');x.fillStyle=g;x.fill();
+  /* photo */
+  if(img){const ir=img.width/img.height,tr=iw/ih;let sw=img.width,shh=img.height,sx=0,sy=0;if(ir>tr){sw=img.height*tr;sx=(img.width-sw)/2}else{shh=img.width/tr;sy=(img.height-shh)/2}
+    x.save();x.shadowColor='rgba(13,24,48,.22)';x.shadowBlur=16;x.shadowOffsetY=5;rr(x,GP,GP,iw,ih,GIR);x.fillStyle='#0D1830';x.fill();x.restore();
+    x.save();rr(x,GP,GP,iw,ih,GIR);x.clip();x.drawImage(img,sx,sy,sw,shh,GP,GP,iw,ih);x.restore();
+    rr(x,GP+.5,GP+.5,iw-1,ih-1,GIR);x.lineWidth=1.5;x.strokeStyle='rgba(255,255,255,.7)';x.stroke()}
+  /* sheen streak across the whole pane, over the photo too, like light on glass */
+  x.save();rr(x,3,3,W-6,H-6,GR);x.clip();x.globalCompositeOperation='screen';
+  const sh=x.createLinearGradient(0,0,W,H);sh.addColorStop(0,'rgba(255,255,255,0)');sh.addColorStop(.26,'rgba(255,255,255,0)');sh.addColorStop(.32,'rgba(255,255,255,.28)');sh.addColorStop(.36,'rgba(255,255,255,.06)');sh.addColorStop(.42,'rgba(255,255,255,0)');sh.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=sh;x.fillRect(0,0,W,H);x.restore();
+  /* rim: bright top-left, soft navy bottom-right so it reads on paper */
+  rr(x,3,3,W-6,H-6,GR);const rm=x.createLinearGradient(0,0,W,H);rm.addColorStop(0,'rgba(255,255,255,1)');rm.addColorStop(.5,'rgba(255,255,255,.55)');rm.addColorStop(1,'rgba(13,24,48,.28)');x.lineWidth=4;x.strokeStyle=rm;x.stroke();
+  rr(x,9,9,W-18,H-18,GR-6);x.lineWidth=1.5;x.strokeStyle='rgba(255,255,255,.55)';x.stroke()}
 let cards=[],SPAN=1;
 function buildHelix(){cards.forEach(m=>{helix.remove(m);m.geometry.dispose();if(m.material.map)m.material.map.dispose();m.material.dispose()});
  const list=W.filter(w=>!w.ai).slice(0,HERO_N);
  cards=list.map((w,i)=>{
-  const pt=w.pt,cw=pt?SS:LS,ch=pt?LS:SS,th=cw/R;
-  const tex=texL.load(w.src);
-  tex.encoding=THREE.sRGBEncoding;tex.anisotropy=4;
-  const mat=new THREE.MeshBasicMaterial({map:tex,alphaMap:pt?maskP:maskL,alphaTest:.02,side:THREE.DoubleSide,transparent:true,opacity:1,toneMapped:false});
+  const pt=w.pt,gs=glassSize(pt),cw=(pt?SS:LS)*1.1,ch=cw*gs.H/gs.W,th=cw/R;
+  const cv=document.createElement('canvas');cv.width=gs.W;cv.height=gs.H;paintGlass(cv,null,w,pt);
+  const tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;tex.anisotropy=4;
+  texL.load(w.src,t=>{paintGlass(cv,t.image,w,pt);tex.needsUpdate=true;t.dispose()});
+  const mat=new THREE.MeshBasicMaterial({map:tex,alphaTest:.01,side:THREE.DoubleSide,transparent:true,depthWrite:false,opacity:1,toneMapped:false});
   const m=new THREE.Mesh(new THREE.CylinderGeometry(R,R,ch,24,1,true,-th/2,th),mat);
   const ang=i*(Math.PI*2/PER),y=i*DY;
   m.userData={w,i,ang,y,op:0,float:new THREE.Vector3((Math.random()-.5)*16,(Math.random()-.5)*12,(Math.random()-.5)*10),spin:(Math.random()-.5)*1.2};
@@ -1650,6 +1670,10 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
 /* menu */
 $('mb').onclick=()=>{const o=$('drawer').classList.toggle('open');$('mb').setAttribute('aria-expanded',String(o))};
 $('drawer').addEventListener('click',e=>{if(e.target.closest('a')){$('drawer').classList.remove('open');$('mb').setAttribute('aria-expanded','false')}});
+/* close the menu on any click/tap outside it, or Esc */
+{const closeM=()=>{if(!$('drawer').classList.contains('open'))return;$('drawer').classList.remove('open');$('mb').setAttribute('aria-expanded','false')};
+ document.addEventListener('pointerdown',e=>{if(!e.target.closest('#drawer,#mb'))closeM()},true);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){const o=$('drawer').classList.contains('open');closeM();if(o)$('mb').focus()}})}
 
 /* statement word fill on scroll */
 {const accent=new Set(['국가대표,','월드컵,','올림픽의','23년.','한','회사에서.']);
@@ -1745,45 +1769,61 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
    its.forEach((li,i)=>{li.classList.toggle('on',i<k||i===cur);li.classList.toggle('cur',i===cur&&p>0)})};
  addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true});addEventListener('resize',upd);upd()}}
 
-/* ---------- project store + admin (테스트 사이트: 이 브라우저에만 저장) ---------- */
+/* ---------- project store + admin ---------- */
 {const CATSET={GX:1,EX:1,SX:1,CX:1};
- /* backend: 브라우저 IndexedDB. 서버가 없는 GitHub Pages 테스트용으로, 다른 사람이나 다른 기기에는 보이지 않음 */
- const DBN='willingto-test',SKEY='wt_test_ok';let idb=null,cred=null;
+ /* backend: Claude artifact storage (db + assets). 편집 권한이 있는 Claude 계정에서만 관리 가능 */
+ let db=null,assets=null,usr=null,SDOC={},ADM={list:[]},isOwn=false,myMail='';
+ const DOMAIN='willingto.co.kr',ADMIN_MAX=10,okMail=v=>new RegExp('^[a-z0-9._%+-]+@'+DOMAIN.replace(/\./g,'\\.')+'$').test(v);
  const uiErr=t=>{const x=new Error(t);x.ui=t;return x};
- function open(){return idb?Promise.resolve(idb):new Promise((res,rej)=>{const r=indexedDB.open(DBN,1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>{idb=r.result;res(idb)};r.onerror=()=>rej(r.error)})}
- async function get(k,def){const d=await open();return new Promise(res=>{const q=d.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>res(q.result===undefined?def:q.result);q.onerror=()=>res(def)})}
- async function put(k,v){const d=await open();return new Promise((res,rej)=>{const t=d.transaction('kv','readwrite');t.objectStore('kv').put(v,k);t.oncomplete=()=>res();t.onerror=()=>rej(uiErr('브라우저 저장 공간이 부족합니다. 휴지통을 비우거나 사진을 줄여 주세요.'))})}
- const dataUrl=blob=>new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=()=>rej(r.error);r.readAsDataURL(blob)});
- async function hash(id,pw,salt){const enc=new TextEncoder();const k=await crypto.subtle.importKey('raw',enc.encode(pw),'PBKDF2',false,['deriveBits']);
-   const bits=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:enc.encode(salt+'|'+id),iterations:150000},k,256);
-   return [...new Uint8Array(bits)].map(b=>b.toString(16).padStart(2,'0')).join('')}
- const rawOf=w=>({id:w.id,url:w.src||w.url,cat:w.cat,title:w.t,desc:w.d||'',year:w.y||'',pt:!!w.pt,pin:!!w.pin,hidden:!!w.hidden,createdAt:w.createdAt||Date.now(),updatedAt:w.updatedAt||Date.now(),deletedAt:w.deletedAt||0});
- async function saveItem(raw){const L=await get('projects',[]);const i=L.findIndex(x=>x.id===raw.id);if(i>=0)L[i]=raw;else L.unshift(raw);await put('projects',L);return raw}
+ const quota=e=>e&&e.code==='quota_exceeded'?uiErr('저장 공간이 가득 찼습니다. 휴지통을 비우거나 오래된 프로젝트를 지운 뒤 다시 시도해 주세요.'):e;
+ const docData=w=>({asset:w.asset||null,url:w.src||w.url||null,cat:w.cat,title:w.t,desc:w.d||'',year:w.y||'',pt:!!w.pt,pin:!!w.pin,intro:!!w.intro,hidden:!!w.hidden,createdAt:w.createdAt||Date.now(),updatedAt:w.updatedAt||Date.now(),deletedAt:w.deletedAt||0});
+ async function saveDoc(id,w){const v=docData(w);await db.doc('projects/'+id).set(v);return {id,...v}}
+ async function loadSettings(){try{const s=await db.doc('settings/site').get();SDOC=s&&s.exists?(s.data()||{}):{}}catch(e){SDOC={}}return SDOC}
  const BE={
-  caps:{mail:false,downloads:false,maxPdfMb:25,accountNote:'테스트 사이트입니다. 아이디·비밀번호와 올린 자료는 이 브라우저에만 저장되고, 다른 사람이나 다른 기기에는 보이지 않습니다.'},
-  src:v=>typeof v.url==='string'&&/^data:image\/(jpeg|png|webp);base64,/.test(v.url)?v.url:null,
+  caps:{mail:false,downloads:false,maxPdfMb:25,accountNote:'관리자 인증은 Claude 계정의 메일 주소로 합니다. 총관리자(JT)가 위 목록에 회사 메일(@'+'willingto.co.kr)을 넣고, 이 페이지를 그 사람에게 편집자로 공유하면 들어올 수 있습니다.'},
+  src:v=>typeof v.url==='string'&&(v.url.startsWith('/_blob/')||v.url.startsWith('https://'))?v.url:(typeof v.asset==='string'?'/_blob/'+v.asset:null),
   broUrl:b=>b.url,
-  async start(){try{setSettings(await get('settings',{}));setItems(await get('projects',[]))}catch(e){console.warn('test store',e)}},
-  async open(){try{cred=await get('cred',null)}catch(e){return{view:'msg',text:'이 브라우저에서는 테스트 저장 공간을 쓸 수 없습니다. 사생활 보호 모드를 끄고 다시 열어 주세요.'}}
-    if(!cred)return{view:'setup'};if(sessionStorage.getItem(SKEY)===cred.hash.slice(0,16))return{view:'app',user:cred.id};return{view:'login'}},
-  async loadAdmin(){const L=await get('projects',[]);const keep=L.filter(w=>!(w.deletedAt&&Date.now()-w.deletedAt>TRASH_DAYS*DAY));if(keep.length!==L.length)await put('projects',keep);setSettings(await get('settings',{}));setItems(keep)},
-  async setup(id,pw){const salt=crypto.getRandomValues(new Uint32Array(4)).join('-');cred={id,salt,hash:await hash(id,pw,salt)};await put('cred',cred);sessionStorage.setItem(SKEY,cred.hash.slice(0,16));return{user:id}},
-  async login(id,pw){const h=await hash(id,pw,cred.salt);if(id===cred.id&&h===cred.hash){sessionStorage.setItem(SKEY,h.slice(0,16));return{user:id}}throw uiErr('아이디 또는 비밀번호가 맞지 않습니다.')},
-  async logout(){sessionStorage.removeItem(SKEY)},
-  async changePassword(o,n){if(await hash(cred.id,o,cred.salt)!==cred.hash)throw uiErr('지금 비밀번호가 맞지 않습니다.');const salt=crypto.getRandomValues(new Uint32Array(4)).join('-');cred={...cred,salt,hash:await hash(cred.id,n,salt)};await put('cred',cred);sessionStorage.setItem(SKEY,cred.hash.slice(0,16))},
-  async create(img,w){const url=await dataUrl(img.blob);return saveItem(rawOf({...w,id:crypto.randomUUID(),src:url}))},
-  async update(old,w,img){const nw={...w,id:old.id};if(img){nw.src=await dataUrl(img.blob);nw.pt=img.pt}return saveItem(rawOf(nw))},
-  async trash(w){return saveItem(rawOf({...w,deletedAt:Date.now(),pin:false}))},
-  async restore(w){return saveItem(rawOf({...w,deletedAt:0,updatedAt:Date.now()}))},
-  async purge(w){const L=await get('projects',[]);await put('projects',L.filter(x=>x.id!==w.id))},
-  async saveSettings(patch){const s=await get('settings',{});await put('settings',{...s,...patch})},
-  async uploadBrochure(f){const s=await get('settings',{}),cur=s.brochure;const url=await dataUrl(f);
-    const prev=[...(cur&&cur.url?[{url:cur.url,name:cur.name,size:cur.size,at:cur.at}]:[]),...((cur&&cur.prev)||[])].slice(0,3);
-    const nb={url,name:f.name.slice(0,120),size:f.size,at:Date.now(),prev};await this.saveSettings({brochure:nb});return nb},
-  async revertBrochure(i){const s=await get('settings',{}),cur=s.brochure,p=[...cur.prev],pick=p.splice(i,1)[0];const nb={...pick,prev:[{url:cur.url,name:cur.name,size:cur.size,at:cur.at},...p].slice(0,3)};await this.saveSettings({brochure:nb});return nb},
-  async log(e){const L=await get('log',[]);await put('log',[e,...L].slice(0,100))},
-  async getLog(){return get('log',[])},
-  async testMail(){throw uiErr('테스트 사이트에서는 메일을 보낼 수 없습니다.')}
+  async start(){try{db=await claude.use('db')}catch(e){db=null}if(!db)return;
+    setSettings(await loadSettings());
+    db.collection('projects').orderBy('createdAt','desc').limit(500).onSnapshot(s=>setItems(s.docs.map(d=>({id:d.id,...d.data()}))),e=>console.warn('projects',e&&e.code))},
+  async open(){if(!db){try{db=await claude.use('db')}catch(e){}}
+    if(!db)return{view:'msg',text:'이 테스트 사이트에서는 관리자 기능을 쓸 수 없습니다. 관리자 화면은 Claude 작업본에서 회사 메일 계정으로 엽니다.'};
+    if(!assets){try{assets=await claude.use('assets')}catch(e){assets=null}}
+    if(!assets)return{view:'msg',text:'이 계정에는 편집 권한이 없어 관리자 화면을 열 수 없습니다. 페이지 소유자에게 편집자(Editor) 권한을 요청해 주세요.'};
+    if(!usr){try{usr=await claude.use('user')}catch(e){usr=null}}
+    isOwn=!!(usr&&await usr.isOwner().catch(()=>false));let p=null;try{p=usr&&await usr.me()}catch(e){}
+    myMail=String((p&&p.email)||'').trim().toLowerCase();const nm=(p&&p.name)||'';
+    await this.loadMembers();
+    if(isOwn)return{view:'app',user:(nm||'소유자')+' (총관리자)'};
+    if(!myMail)return{view:'msg',text:'Claude 계정의 메일 주소를 확인하지 못했습니다. 회사 메일(@'+DOMAIN+')로 가입한 Claude 계정으로 로그인해 주세요.'};
+    if(!okMail(myMail))return{view:'msg',text:'관리자는 회사 메일(@'+DOMAIN+') 계정만 될 수 있습니다. 지금 계정: '+myMail};
+    if(!ADM.list.some(m=>m.email===myMail))return{view:'msg',text:myMail+' 계정은 아직 관리자로 등록되지 않았습니다. 총관리자에게 추가를 요청해 주세요.'};
+    return{view:'app',user:myMail}},
+  async loadMembers(){let s=null;try{s=await db.doc('admin/members').get()}catch(e){}ADM=s&&s.exists?(s.data()||{list:[]}):{list:[]};if(!Array.isArray(ADM.list))ADM.list=[];return ADM.list},
+  async addMember(email){if(!isOwn)throw uiErr('관리자 추가는 총관리자만 할 수 있습니다.');email=email.trim().toLowerCase();
+    if(!okMail(email))throw uiErr('회사 메일(@'+DOMAIN+') 주소만 넣을 수 있습니다.');await this.loadMembers();
+    if(ADM.list.some(m=>m.email===email))throw uiErr('이미 관리자입니다.');if(ADM.list.length>=ADMIN_MAX)throw uiErr('관리자는 '+ADMIN_MAX+'명까지 넣을 수 있습니다.');
+    ADM={list:[...ADM.list,{email,addedAt:Date.now()}],updatedAt:Date.now()};await db.doc('admin/members').set(ADM);return ADM.list},
+  async removeMember(email){if(!isOwn)throw uiErr('관리자 삭제는 총관리자만 할 수 있습니다.');await this.loadMembers();
+    ADM={list:ADM.list.filter(m=>m.email!==email),updatedAt:Date.now()};await db.doc('admin/members').set(ADM);return ADM.list},
+  async loadAdmin(){setSettings(await loadSettings());
+    const old=uploads.filter(w=>w.deletedAt&&Date.now()-w.deletedAt>TRASH_DAYS*DAY);for(const w of old){try{await this.purge(w)}catch(e){}}},
+  async logout(){},
+  async create(img,w){try{const a=await assets.upload(img.blob);const ref=db.collection('projects').doc();const v=docData({...w,asset:a.id,src:a.url});await ref.set(v);return ref.id?{id:ref.id,...v}:null}catch(e){throw quota(e)}},
+  async update(old,w,img){try{let nw={...w};if(img){const a=await assets.upload(img.blob);nw={...nw,asset:a.id,src:a.url,pt:img.pt}}
+    const r=await saveDoc(old.id,nw);if(img&&old.asset){try{await assets.delete(old.asset)}catch(e){}}return r}catch(e){throw quota(e)}},
+  async trash(w){return saveDoc(w.id,{...w,deletedAt:Date.now()})},
+  async restore(w){return saveDoc(w.id,{...w,deletedAt:0,updatedAt:Date.now()})},
+  async purge(w){await db.doc('projects/'+w.id).delete();if(w.asset){try{await assets.delete(w.asset)}catch(e){}}},
+  async saveSettings(patch){SDOC={...SDOC,...patch,updatedAt:Date.now()};await db.doc('settings/site').set(SDOC)},
+  async uploadBrochure(f){let a;try{a=await assets.upload(f)}catch(e){throw quota(e)}const cur=SDOC.brochure;
+    const prev=[...(cur&&cur.url?[{url:cur.url,asset:cur.asset,name:cur.name,size:cur.size,at:cur.at}]:[]),...((cur&&cur.prev)||[])];
+    for(const x of prev.slice(3)){if(x.asset){try{await assets.delete(x.asset)}catch(e){}}}
+    const nb={url:a.url,asset:a.id,name:f.name.slice(0,120),size:f.size,at:Date.now(),prev:prev.slice(0,3)};await this.saveSettings({brochure:nb});return nb},
+  async revertBrochure(i){const cur=SDOC.brochure,p=[...cur.prev],pick=p.splice(i,1)[0];const nb={...pick,prev:[{url:cur.url,asset:cur.asset,name:cur.name,size:cur.size,at:cur.at},...p].slice(0,3)};await this.saveSettings({brochure:nb});return nb},
+  async log(e){let s=null;try{s=await db.doc('admin/log').get()}catch(x){}const items=[e,...((s&&s.exists&&s.data().items)||[])].slice(0,100);await db.doc('admin/log').set({items})},
+  async getLog(){const s=await db.doc('admin/log').get();return (s&&s.exists&&s.data().items)||[]},
+  async testMail(){throw uiErr('이 작업본에서는 메일을 보낼 수 없습니다.')}
  };
  /* ===== shared admin app (same code in the 작업본 and the public site) ===== */
  BUILTIN.forEach(w=>{if(!w.id)w.id='b:'+w.img});
@@ -1811,14 +1851,23 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
 
  /* ---------- project data ---------- */
  function toItem(v){if(!v||!CATSET[v.cat]||typeof v.title!=='string')return null;const src=BE.src(v);if(!src)return null;
-   return {id:String(v.id),asset:typeof v.asset==='string'?v.asset:null,img:'',t:v.title.slice(0,80),cat:v.cat,y:typeof v.year==='string'?v.year.slice(0,10):'',d:typeof v.desc==='string'?v.desc.slice(0,600):'',ai:false,src,pt:!!v.pt,pin:!!v.pin,hidden:!!v.hidden,builtin:false,own:true,createdAt:+v.createdAt||0,updatedAt:+v.updatedAt||+v.createdAt||0,deletedAt:+v.deletedAt||0}}
+   return {id:String(v.id),asset:typeof v.asset==='string'?v.asset:null,img:'',t:v.title.slice(0,80),cat:v.cat,y:typeof v.year==='string'?v.year.slice(0,10):'',d:typeof v.desc==='string'?v.desc.slice(0,600):'',ai:false,src,pt:!!v.pt,pin:!!v.pin,intro:!!v.intro,hidden:!!v.hidden,builtin:false,own:true,createdAt:+v.createdAt||0,updatedAt:+v.updatedAt||+v.createdAt||0,deletedAt:+v.deletedAt||0}}
  const live=()=>uploads.filter(w=>!w.deletedAt);
  function pinned(){const P=live().filter(w=>w.pin&&!w.hidden),ord=ST.pinOrder||[];return P.sort((a,b)=>{const ia=ord.indexOf(a.id),ib=ord.indexOf(b.id);return (ia<0?1e9:ia)-(ib<0?1e9:ib)||b.updatedAt-a.updatedAt})}
  function compose(){const pins=pinned();return [...pins,...live().filter(w=>!w.pin&&!w.hidden).sort((a,b)=>b.updatedAt-a.updatedAt),...BUILTIN.filter(w=>!(ST.hiddenBuiltin||[]).includes(w.id))]}
- function applyUploads(){W.splice(0,W.length,...compose());renderFilt();renderTabs();renderDiv(curDiv,divPage);if(window.__rebuildHelix)window.__rebuildHelix();if(state==='app')render()}
+ function applyUploads(){renderIntro();W.splice(0,W.length,...compose());renderFilt();renderTabs();renderDiv(curDiv,divPage);if(window.__rebuildHelix)window.__rebuildHelix();if(state==='app')render()}
+ /* intro brick wall: up to INTRO_N projects marked "소개 구간에 노출" replace the default photos, newest first.
+    Every brick is landscape (about 2:1), so landscape uploads take the first bricks and portrait ones fill the rest, cropped from the upper third. */
+ const INTRO_N=5;let introDef=null;
+ function renderIntro(){const F=[...document.querySelectorAll('.cgrid .ph')];if(!F.length)return;
+   if(!introDef)introDef=F.map(f=>{const i=f.querySelector('img');return{c:f.querySelector('figcaption').textContent,src:i.getAttribute('src'),alt:i.alt}});
+   const P=live().filter(w=>w.intro&&!w.hidden).sort((a,b)=>b.updatedAt-a.updatedAt).slice(0,INTRO_N).sort((a,b)=>(a.pt?1:0)-(b.pt?1:0));
+   F.forEach((f,k)=>{const w=P[k],d=introDef[k],i=f.querySelector('img');
+     f.querySelector('figcaption').textContent=w?(w.t+(w.y?', '+w.y:'')):d.c;
+     i.setAttribute('src',w?w.src:d.src);i.alt=w?(w.t+' 현장'):d.alt;i.style.objectPosition=w&&w.pt?'50% 30%':''})}
  function setItems(raw){uploads=(raw||[]).map(toItem).filter(Boolean);applyUploads()}
  function setSettings(s){ST={...ST,...(s||{})};['hiddenBuiltin','pinOrder','mailTo'].forEach(k=>{if(!Array.isArray(ST[k]))ST[k]=[]});applyContent();applyUploads()}
- const toRaw=w=>({id:w.id,asset:w.asset,url:w.src,cat:w.cat,title:w.t,desc:w.d,year:w.y,pt:w.pt,pin:w.pin,hidden:w.hidden,createdAt:w.createdAt,updatedAt:w.updatedAt,deletedAt:w.deletedAt});
+ const toRaw=w=>({id:w.id,asset:w.asset,url:w.src,cat:w.cat,title:w.t,desc:w.d,year:w.y,pt:w.pt,pin:w.pin,intro:w.intro,hidden:w.hidden,createdAt:w.createdAt,updatedAt:w.updatedAt,deletedAt:w.deletedAt});
  function putLocal(raw){const it=toItem(raw);if(!it)return;const i=uploads.findIndex(x=>x.id===it.id);if(i>=0)uploads[i]=it;else uploads.unshift(it);applyUploads()}
  BE.start();
 
@@ -1828,40 +1877,22 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
  async function openAdm(){lastFocus=document.activeElement;adm.hidden=false;document.body.style.overflow='hidden';
    host().innerHTML=`<div class="ad-center"><p class="ad-msg">불러오는 중…</p></div>`;
    let r;try{r=await BE.open()}catch(e){r={view:'msg',text:'관리자 화면을 열지 못했습니다. 잠시 뒤 다시 시도해 주세요.'}}
-   if(r.view==='app'){me=r.user||'';enterApp()}else if(r.view==='login')renderLogin();else if(r.view==='setup')renderSetup();else gate(`<p class="ad-msg">${esc2(r.text)}</p>`)}
+   if(r.view==='app'){me=r.user||'';enterApp()}else gate(`<p class="ad-msg">${esc2(r.text)}</p>`)}
  function closeAdm(){adm.hidden=true;document.body.style.overflow='';state='';if(location.hash==='#admin')history.replaceState(null,'',location.pathname+location.search);if(lastFocus&&lastFocus.focus)lastFocus.focus()}
  addEventListener('keydown',e=>{if(e.key!=='Escape'||adm.hidden)return;if(!$('adDrawer').hidden){closeDrawer();return}closeAdm()});
  $('admLink').addEventListener('click',e=>{e.preventDefault();openAdm()});
  if(location.hash==='#admin')setTimeout(openAdm,300);
  addEventListener('hashchange',()=>{if(location.hash==='#admin'&&adm.hidden)openAdm()});
  let tt;function toast(t,bad){const e=$('adToast');e.textContent=t;e.classList.toggle('bad',!!bad);e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2200)}
- const fail=(e,fallback)=>{if(e&&e.status===401){renderLogin('로그인 시간이 지났습니다. 다시 로그인해 주세요.');return true}toast((e&&e.ui)||fallback||'저장하지 못했습니다. 잠시 뒤 다시 시도해 주세요.',true);return false};
+ const fail=(e,fallback)=>{if(e&&(e.status===401||e.code==='permission_denied')){gate('<p class="ad-msg err">권한이 없어 저장하지 못했습니다. 이 페이지의 편집자 권한을 확인해 주세요.</p>');return true}toast((e&&e.ui)||fallback||'저장하지 못했습니다. 잠시 뒤 다시 시도해 주세요.',true);return false};
  function gate(inner){state='gate';host().innerHTML=`<div class="ad-center"><div class="ad-gate"><div class="ad-brand dark"><b>WILLINGTO</b><span>ADMIN</span></div>${inner}<button type="button" class="ad-link" id="gClose">홈페이지로 돌아가기</button></div></div>`;$('gClose').onclick=closeAdm}
- function renderLogin(note=''){gate(`${note?`<p class="ad-msg err">${esc2(note)}</p>`:''}<form id="fLog" class="ad-form one" novalidate>
-     <div><label for="lId">아이디</label><input id="lId" autocomplete="username"></div>
-     <div><label for="lPw">비밀번호</label><input id="lPw" type="password" autocomplete="current-password"></div>
-     <button class="ad-btn pri wide" type="submit">로그인</button><p class="ad-msg err" id="lMsg" aria-live="polite"></p></form>`);
-   $('lId').focus();
-   $('fLog').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button');const id=$('lId').value.trim(),pw=$('lPw').value;
-     if(!id||!pw){$('lMsg').textContent='아이디와 비밀번호를 입력해 주세요.';return}
-     b.disabled=true;try{const r=await BE.login(id,pw);me=(r&&r.user)||id;enterApp()}catch(err){b.disabled=false;$('lMsg').textContent=err.ui||'아이디 또는 비밀번호가 맞지 않습니다.';$('lPw').value='';$('lPw').focus()}}}
- function renderSetup(){gate(`<p class="ad-msg">처음 한 번만 관리자 아이디와 비밀번호를 정합니다.</p><form id="fSet" class="ad-form one" novalidate>
-     <div><label for="sId">아이디</label><input id="sId" autocomplete="username"></div>
-     <div><label for="sPw">비밀번호 <small>8자 이상</small></label><input id="sPw" type="password" autocomplete="new-password"></div>
-     <div><label for="sPw2">비밀번호 확인</label><input id="sPw2" type="password" autocomplete="new-password"></div>
-     <button class="ad-btn pri wide" type="submit">관리자 계정 만들기</button><p class="ad-msg err" id="sMsg" aria-live="polite"></p></form>`);
-   $('sId').focus();
-   $('fSet').onsubmit=async e=>{e.preventDefault();const id=$('sId').value.trim(),pw=$('sPw').value,pw2=$('sPw2').value,m=$('sMsg');
-     if(id.length<3)return m.textContent='아이디는 3자 이상으로 입력해 주세요.';if(pw.length<8)return m.textContent='비밀번호는 8자 이상으로 입력해 주세요.';if(pw!==pw2)return m.textContent='비밀번호가 서로 다릅니다.';
-     const b=e.target.querySelector('button');b.disabled=true;try{await BE.setup(id,pw);me=id;enterApp()}catch(err){b.disabled=false;m.textContent=err.ui||'저장하지 못했습니다. 편집 권한을 확인해 주세요.'}}}
-
  const MENU=[['dash','대시보드'],['proj','프로젝트'],['hero','첫 화면'],['content','홈페이지 문구'],['bro','회사소개서'],['set','설정']];
  async function enterApp(){state='app';
    host().innerHTML=`<div class="ad-app"><aside class="ad-side"><div class="ad-brand"><b>WILLINGTO</b><span>ADMIN</span></div><nav class="ad-nav" id="adNav" aria-label="관리 메뉴"></nav>
-     <div class="ad-sfoot"><span>로그인</span><b id="adMe"></b><button type="button" class="ad-link lime" id="adHome">홈페이지 보기</button><button type="button" class="ad-link" id="adOut">로그아웃</button></div></aside>
+     <div class="ad-sfoot"><span>인증된 계정</span><b id="adMe"></b><button type="button" class="ad-link lime" id="adHome">홈페이지 보기</button><button type="button" class="ad-link" id="adOut">관리자 화면 닫기</button></div></aside>
      <main class="ad-main" id="adMain"></main></div>`;
    $('adMe').textContent=me||'관리자';$('adHome').onclick=closeAdm;
-   $('adOut').onclick=async()=>{try{await BE.logout()}catch(e){}renderLogin()};
+   $('adOut').onclick=closeAdm;
    try{await BE.loadAdmin()}catch(e){if(fail(e,'자료를 불러오지 못했습니다.'))return}
    render()}
  function go(v){view=v;eDraft=null;render();const m=$('adMain');if(m)m.scrollTop=0}
@@ -1954,7 +1985,7 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
      <div class="full"><label for="eD">설명 <small>필수 · 갤러리 카드 아래 한두 줄 · <span id="eDn">${d.d.length}</span>/300</small></label><textarea id="eD" maxlength="300">${esc2(d.d)}</textarea></div>
    </div>
    <p class="ad-msg err" id="eMsg" aria-live="polite"></p>
-   <div class="ad-dfoot"><button type="button" class="ad-btn pri" id="eSave">${w?'저장':'올리기'}</button>${w?`<button type="button" class="ad-btn" id="ePin">${w.pin?'첫 화면 고정 풀기':'첫 화면에 고정'}</button><button type="button" class="ad-btn" id="eHide">${w.hidden?'홈페이지에 다시 보이기':'홈페이지에서 숨기기'}</button><button type="button" class="ad-btn danger" id="eDel" style="margin-left:auto">삭제</button>`:''}</div>`);
+   <div class="ad-dfoot"><button type="button" class="ad-btn pri" id="eSave">${w?'저장':'올리기'}</button>${w?`<button type="button" class="ad-btn" id="ePin">${w.pin?'첫 화면 고정 풀기':'첫 화면에 고정'}</button><button type="button" class="ad-btn" id="eIntro">${w.intro?'소개 구간에서 빼기':'소개 구간에 노출'}</button><button type="button" class="ad-btn" id="eHide">${w.hidden?'홈페이지에 다시 보이기':'홈페이지에서 숨기기'}</button><button type="button" class="ad-btn danger" id="eDel" style="margin-left:auto">삭제</button>`:''}</div>`);
    $('eX').onclick=closeDrawer;
    const inp=$('eFile'),up=$('eUp');
    up.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();inp.click()}};
@@ -1976,11 +2007,13 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
      if(y&&!/^\d{4}$/.test(y)){$('eMsg').textContent='연도는 숫자 4자리로 입력해 주세요.';return}
      const b=$('eSave');b.disabled=true;b.textContent='저장하는 중…';
      try{const img=d.img?await finalBlob(d):null;const now=Date.now();
-       const nw={...(w||{}),cat,t,d:ds,y,pin:w?w.pin:false,hidden:w?w.hidden:false,pt:img?img.pt:(w?w.pt:false),createdAt:w?w.createdAt:now,updatedAt:now,deletedAt:0};
+       const nw={...(w||{}),cat,t,d:ds,y,pin:w?w.pin:false,intro:w?!!w.intro:false,hidden:w?w.hidden:false,pt:img?img.pt:(w?w.pt:false),createdAt:w?w.createdAt:now,updatedAt:now,deletedAt:0};
        const raw=w?await BE.update(w,nw,img):await BE.create(img,nw);if(raw)putLocal(raw);
        logAct(w?'프로젝트 수정':'프로젝트 올림',t);closeDrawer();toast(w?'저장했습니다. 첫 화면 앞쪽으로 갑니다.':'올렸습니다. 첫 화면과 갤러리에 바로 보입니다.')}
      catch(e){b.disabled=false;b.textContent=w?'저장':'올리기';if(!fail(e))$('eMsg').textContent=(e&&e.ui)||'저장하지 못했습니다.'}};
    if(w){$('ePin').onclick=()=>quick(w,{pin:!w.pin},w.pin?'첫 화면 고정을 풀었습니다':'첫 화면에 고정했습니다',w.pin?'고정 해제':'첫 화면 고정');
+     $('eIntro').onclick=()=>{if(!w.intro&&live().filter(x=>x.intro&&!x.hidden).length>=INTRO_N){toast(`소개 구간은 ${INTRO_N}장까지 노출할 수 있습니다. 다른 사진을 먼저 빼 주세요.`,true);return}
+       quick(w,{intro:!w.intro},w.intro?'소개 구간에서 뺐습니다':'소개 구간에 넣었습니다. 가로 사진이 먼저 배치됩니다.',w.intro?'소개 구간 제외':'소개 구간 노출')};
      $('eHide').onclick=()=>quick(w,{hidden:!w.hidden},w.hidden?'다시 보이게 했습니다':'홈페이지에서 숨겼습니다',w.hidden?'프로젝트 공개':'프로젝트 숨김');
      $('eDel').onclick=async()=>{const b=$('eDel');if(!b.classList.contains('arm')){b.classList.add('arm');b.textContent='휴지통으로 옮길까요?';return}
        b.disabled=true;try{putLocal(await BE.trash(w));logAct('프로젝트 삭제',w.t);closeDrawer();toast(`휴지통으로 옮겼습니다. ${TRASH_DAYS}일 안에 되돌릴 수 있습니다.`)}catch(e){b.disabled=false;fail(e)}}}
@@ -2083,9 +2116,12 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
 
  /* ---------- settings ---------- */
  async function vSet(){const M=ST.mailTo||[];
-   main(head('설정','관리자 계정, 문의 메일, 활동 기록')+
-   `<div class="ad-g2"><div class="ad-card"><h2>관리자 계정</h2><div class="ad-row"><div><b>${esc2(me||'관리자')}</b><span>지금 로그인한 계정</span></div></div>
-     <form class="ad-form" id="pwF" novalidate style="margin-top:8px"><div class="full"><label for="pw0">지금 비밀번호</label><input id="pw0" type="password" autocomplete="current-password"></div><div><label for="pw1">새 비밀번호 <small>8자 이상</small></label><input id="pw1" type="password" autocomplete="new-password"></div><div><label for="pw2">새 비밀번호 확인</label><input id="pw2" type="password" autocomplete="new-password"></div><div class="full"><button class="ad-btn sm pri" type="submit">비밀번호 바꾸기</button> <span class="ad-msg err" id="pwM" aria-live="polite"></span></div></form>
+   main(head('설정','관리자, 문의 메일, 활동 기록')+
+   `<div class="ad-g2"><div class="ad-card"><h2>관리자 <small>회사 메일 인증</small></h2>
+     <div class="ad-row"><div><b>${esc2(me||'관리자')}</b><span>지금 인증된 계정</span></div></div>
+     <div class="ad-row"><div><b>총관리자 (페이지 소유자)</b><span>관리자 추가·삭제 권한</span></div></div>
+     ${ADM.list.map(m=>`<div class="ad-row"><div><b>${esc2(m.email)}</b><span>관리자 · ${fmtD(m.addedAt)} 추가</span></div>${isOwn?`<button type="button" class="ad-btn sm danger" data-am="${esc2(m.email)}">빼기</button>`:''}</div>`).join('')}
+     ${isOwn?`<div class="ad-addrow ad-mailrow"><input id="aNew" inputmode="email" autocomplete="off" placeholder="아이디 (예: hong)" aria-label="추가할 관리자 회사 메일 아이디"><span class="ad-dom">@${DOMAIN}</span><button type="button" class="ad-btn sm pri" id="aAdd">관리자 추가</button></div>`:''}
      <p class="ad-mut" style="margin:12px 0 0">${esc2(BE.caps.accountNote)}</p></div>
     <div class="ad-card"><h2>문의 메일 <small>홈페이지 문의 폼 → 메일</small></h2>
      <p class="ad-mut" style="margin:0 0 10px">홈페이지 문의 폼에 적힌 내용이 아래 주소로 메일로 갑니다. 답장을 누르면 문의한 분에게 바로 회신됩니다. 관리자 페이지에는 문의를 쌓아 두지 않습니다.${BE.caps.mail?'':' <b>이 작업본에서는 실제 메일이 나가지 않습니다.</b>'}</p>
@@ -2093,9 +2129,10 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
      <div class="ad-addrow"><input id="mNew" type="email" placeholder="받는 주소 추가 (예: sales@willingto.co.kr)" aria-label="받는 주소 추가"><button type="button" class="ad-btn sm pri" id="mAdd">추가</button></div>
      ${BE.caps.mail?`<button type="button" class="ad-btn sm" id="mTest" style="margin-top:10px">테스트 메일 보내기</button>`:''}</div></div>
    <h2 class="ad-h2">활동 기록 <small>최근 100건</small></h2><div id="logBox"><p class="ad-mut">불러오는 중…</p></div>`);
-   $('pwF').onsubmit=async e=>{e.preventDefault();const m=$('pwM'),a=$('pw0').value,b1=$('pw1').value,b2=$('pw2').value;
-     if(!a)return m.textContent='지금 비밀번호를 입력해 주세요.';if(b1.length<8)return m.textContent='새 비밀번호는 8자 이상으로 입력해 주세요.';if(b1!==b2)return m.textContent='새 비밀번호가 서로 다릅니다.';
-     const btn=e.target.querySelector('button');btn.disabled=true;try{await BE.changePassword(a,b1);e.target.reset();m.textContent='';logAct('비밀번호 변경','');toast('비밀번호를 바꿨습니다.')}catch(err){if(!fail(err,'바꾸지 못했습니다.'))m.textContent=err.ui||'지금 비밀번호가 맞지 않습니다.'}btn.disabled=false};
+   document.querySelectorAll('[data-am]').forEach(b=>b.onclick=async()=>{const em=b.dataset.am;b.disabled=true;try{await BE.removeMember(em);logAct('관리자 삭제',em);toast('관리자에서 뺐습니다');vSet()}catch(e){b.disabled=false;fail(e,'빼지 못했습니다.')}});
+   if($('aAdd')){$('aAdd').onclick=async()=>{let v=$('aNew').value.trim().toLowerCase();if(!v){toast('아이디를 입력해 주세요.',true);$('aNew').focus();return}
+     if(!v.includes('@'))v+='@'+DOMAIN;const b=$('aAdd');b.disabled=true;try{await BE.addMember(v);logAct('관리자 추가',v);toast(v+' 추가했습니다. 페이지 공유에서 편집자로 초대해 주세요.');vSet()}catch(e){b.disabled=false;fail(e,'추가하지 못했습니다.')}};
+     $('aNew').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('aAdd').click()}}}
    document.querySelectorAll('[data-rm]').forEach(b=>b.onclick=async()=>{const n=M.filter((_,i)=>i!==+b.dataset.rm);if(await saveST({mailTo:n})){logAct('문의 메일 주소 삭제',M[+b.dataset.rm]);toast('뺐습니다');vSet()}});
    $('mAdd').onclick=async()=>{const v=$('mNew').value.trim().toLowerCase();if(!/^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/.test(v)){toast('메일 주소 형식을 확인해 주세요.',true);$('mNew').focus();return}
      if(M.includes(v)){toast('이미 있는 주소입니다.',true);return}if(M.length>=5){toast('받는 주소는 5곳까지 넣을 수 있습니다.',true);return}
@@ -2181,10 +2218,8 @@ document.querySelectorAll('.swapf img,.cd img,.side img,.mcard img').forEach(img
 document.querySelectorAll('.cd .swap').forEach(w=>{w.style.flex='1';w.style.minHeight='0';w.firstChild.style.height='100%'});
 document.querySelectorAll('.mcard .swap').forEach(w=>{w.style.height='100%'});
 document.querySelectorAll('.side .swap').forEach(w=>{w.style.position='absolute';w.style.inset='0';w.style.zIndex='-1'});
-/* 교체 표시: 공개 사이트에서는 숨김, 주소 뒤에 ?review 를 붙이면 검토용으로 보임 */
-if(!new URLSearchParams(location.search).has('review'))document.body.classList.add('clean');
-else{const tg=document.createElement('button');tg.className='tgl';tg.type='button';tg.textContent='교체 표시 끄기';document.body.appendChild(tg);
-tg.onclick=()=>{const c=document.body.classList.toggle('clean');tg.textContent=c?'교체 표시 켜기':'교체 표시 끄기'}}
+const tg=document.createElement('button');tg.className='tgl';tg.type='button';tg.textContent='교체 표시 끄기';document.body.appendChild(tg);
+tg.onclick=()=>{const c=document.body.classList.toggle('clean');tg.textContent=c?'교체 표시 켜기':'교체 표시 끄기'};
 
 /* contact form */
 $('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=$('fmsg');m.classList.remove('err');
@@ -2192,15 +2227,35 @@ $('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=$(
   if(need.length){m.classList.add('err');m.textContent=need.map(x=>x[1]).join(', ')+'을(를) 입력해 주세요.';$(need[0][0]).focus();return}
   if($('f-mail').value.trim()&&!$('f-mail').checkValidity()){m.classList.add('err');m.textContent='이메일 형식을 확인해 주세요.';$('f-mail').focus();return}
   if(!$('f-ok').checked){m.classList.add('err');m.textContent='개인정보 수집·이용 동의가 필요합니다.';return}
-  m.textContent='테스트 사이트라 실제로 보내지지 않습니다. 공개 사이트에서는 담당자 메일로 바로 전달됩니다.';});
+  m.textContent='시안 화면이라 실제로 전송되지는 않습니다. 공개 시 담당자 메일로 연결됩니다.';});
 }
 
 /* logo hidden anim on touch */
 {const l=document.querySelector('.lg');if(l&&matchMedia('(hover:none)').matches){l.addEventListener('touchstart',()=>{l.classList.remove('play');void l.offsetWidth;l.classList.add('play');setTimeout(()=>l.classList.remove('play'),1600)},{passive:true})}}
 </script>
-<script>/*MICRO-UX JS*/(()=>{const tn=document.querySelector('.tn');if(!tn)return;const k=document.createElement('span');k.className='tnk';k.setAttribute('aria-hidden','true');tn.prepend(k);tn.classList.add('has-k');
-const mv=()=>{const a=tn.querySelector('a[aria-current="true"]');if(!a||tn.offsetParent===null){k.style.opacity=0;return}k.style.opacity=1;k.style.width=a.offsetWidth+'px';k.style.transform='translateX('+a.offsetLeft+'px)'};
-new MutationObserver(mv).observe(tn,{subtree:true,attributes:true,attributeFilter:['aria-current']});addEventListener('resize',mv);requestAnimationFrame(mv)})();</script>
-<div style="position:fixed;left:12px;bottom:12px;z-index:150;background:#D4F25A;color:#0D1830;font:800 12px/1 Pretendard,system-ui,sans-serif;padding:8px 12px;border-radius:999px;box-shadow:0 4px 16px rgba(13,24,48,.2);pointer-events:none">테스트 사이트 · 관리자 자료는 이 브라우저에만 저장</div>
+<script>
+/* ===== motion pack (2026-12-19) ===== */
+(()=>{const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;const de=document.documentElement;if(!RM)de.classList.add('mo');
+ const q=(s,r=document)=>r.querySelector(s),qa=(s,r=document)=>[...r.querySelectorAll(s)];
+ const io=(els,fn,opt)=>{if(!('IntersectionObserver' in window)){els.forEach(fn);return}const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){fn(e.target);o.unobserve(e.target)}}),opt||{threshold:.25});els.forEach(e=>o.observe(e))};
+ /* 1 floors: pinned scroll walks the four floors and the six steps */
+ const fl=q('#floors'),fs=q('#fstep'),flow=qa('#floors .flow li');const pinMQ=matchMedia('(min-width:901px) and (min-height:620px)');let last=-1,raf=0;
+ if(fl&&!RM)fl.classList.add('pin');
+ function fupd(){raf=0;if(!fl)return;const r=fl.getBoundingClientRect(),H=innerHeight;
+   let p=fl.classList.contains('pin')&&pinMQ.matches?(-r.top)/Math.max(1,r.height-H):(H*.65-r.top)/Math.max(1,r.height);p=Math.max(0,Math.min(1,p));
+   const i=Math.min(3,Math.floor(p*4));if(i!==last&&typeof pickF==='function'){last=i;pickF(i)}
+   if(fs){fs.querySelector('b').textContent='0'+(i+1);fs.style.setProperty('--fp',p.toFixed(3))}
+   const n=Math.ceil(p*flow.length+.001);flow.forEach((li,k)=>li.classList.toggle('on',k<n&&p>0))}
+ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(fupd)},{passive:true});addEventListener('resize',fupd);fupd();
+ /* 2 counters */
+ const nums=qa('.cofacts .nums b>span');
+ io(nums,el=>{if(RM)return;const fin=el.textContent.trim(),t=parseInt(fin.replace(/[^0-9]/g,''),10);if(!t)return;const t0=performance.now(),D=1400;
+   const step=now=>{const k=Math.min(1,(now-t0)/D),v=Math.round(t*(1-Math.pow(1-k,3)));el.textContent=k<1?String(v):fin;if(k<1)requestAnimationFrame(step)};el.textContent='0';requestAnimationFrame(step)},{threshold:.6});
+ /* 3 brick photos open from below, one after another */
+ qa('.cgrid .ph').forEach((f,i)=>f.style.setProperty('--d',(i%3)*.12+'s'));io(qa('.cgrid'),g=>{const go=()=>qa('.ph',g).forEach(f=>f.classList.add('in'));go()},{threshold:.08});
+ /* 6 footer wordmark rises */
+ io(qa('.flogo'),f=>f.classList.add('in'),{threshold:.3});
+})();
+</script>
 </body>
 </html>
