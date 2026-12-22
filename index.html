@@ -3,17 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>[스튜디오] 윌링투 홈페이지 2안 (작업본)</title>
-<meta name="claude:search" content="광고·행사 대행사 윌링투의 기업 홈페이지 시안 작업본입니다. 3D 사옥 라인 드로잉 히어로, 연혁, 사업부별 프로젝트 갤러리, 파트너 로고, 약도와 문의 폼으로 구성됩니다. 네이비와 라임 색의 기업 사이트, 에이전시 포트폴리오 사이트에 가깝습니다.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<title>(주)윌링투 | 종합 XTL 대행사</title>
+<meta property="og:type" content="website"><meta property="og:title" content="(주)윌링투 | 종합 XTL 대행사"><meta property="og:description" content="2003년부터 스포츠 대회, 브랜드 행사, 팝업 공간을 기획부터 제작, 설치, 철거까지 맡아 온 종합 XTL 대행사 윌링투입니다."><meta property="og:url" content="https://jayteenam.github.io/willingto-test/"><meta property="og:image" content="https://jayteenam.github.io/willingto-test/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Han+Sans&display=swap">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Han+Sans&display=swap">
+<meta name="description" content="2003년부터 스포츠 대회, 브랜드 행사, 팝업 공간을 기획부터 제작, 설치, 철거까지 맡아 온 종합 XTL 대행사 윌링투입니다.">
+<noscript><style>.loader{display:none}.rv,.ph{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
 <style>
-/* VOICE: 한 사람의 포트폴리오처럼, 회사 자체가 주인공. 자신 있고 장난기 있는 선언.
-   IDEA: 레이서 개인 사이트의 '인물 + 와이어 헬멧' 자리에 윌링투 사옥을 세운다. 마우스를 대면 사옥의 뼈대(와이어)가 드러난다.
-   PICTURE: 종이색 바탕 등고선 위 가운데 사옥 컷아웃, 커서 주변 원 안에서 라임 와이어프레임으로 바뀜.
-   COLOUR and TYPE: 종이 #F2F0EA / 네이비 #0D1830 번갈아, 라임 #D4F25A. 고딕 계열만 사용(명조·세리프 금지, JT 2026-12-19). 본문 Pretendard, 강조어 Black Han Sans, 슬로건 Anton.
-   LAYOUT: 히어로 → 흐르는 선언 → 문장 선언 → 흩어진 현장 사진 → 현장/사옥 갈림 → 층 안내 → 현장 명예의 전당 → 파트너 → 엔드카드 푸터. */
 :root{color-scheme:light;--paper:#F2F0EA;--paper2:#E8E5DC;--navy:#0D1830;--navy2:#16244A;--ink:#141A24;--mut:#5A6170;--lime:#D4F25A;--limeD:#A9C63A;--line:rgba(20,26,36,.14)}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
@@ -225,6 +222,11 @@ button{font:inherit;color:inherit}
 /* header */
 .top{position:fixed;inset:0 0 auto;z-index:40;display:flex;justify-content:space-between;align-items:flex-start;padding:18px max(2vw,16px);pointer-events:none}
 .top>*{pointer-events:auto}
+.top{transition:background .25s,padding .25s}
+.top.bar{background:rgba(242,240,234,.96);padding-top:12px;padding-bottom:12px;box-shadow:0 1px 0 rgba(20,26,36,.1)}
+.top.bar.dark{background:rgba(13,24,48,.96);box-shadow:0 1px 0 rgba(242,240,234,.12)}
+.lg{display:inline-flex;align-items:center;min-height:44px}
+.tl1{white-space:nowrap;display:inline-flex;gap:4px;align-items:center;min-height:32px;text-decoration:underline;text-decoration-color:rgba(127,127,127,.5);text-underline-offset:4px}
 .lg{line-height:.92;font-size:24px;color:#00113E;mix-blend-mode:normal}
 .lg span{display:block}
 .lg .a{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;font-size:27px;letter-spacing:.01em}
@@ -407,31 +409,18 @@ button{font:inherit;color:inherit}
 }
 
 /* contact form */
-.form{max-width:860px;margin:44px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:left}
-.form label{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;color:rgba(242,240,234,.7);margin-bottom:6px}
-.form input,.form select,.form textarea{width:100%;height:50px;border-radius:12px;border:1.5px solid rgba(242,240,234,.22);background:rgba(242,240,234,.05);color:var(--paper);font:inherit;font-size:16px;padding:0 14px}
-.form select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--lime) 50%),linear-gradient(135deg,var(--lime) 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 14px) 22px;background-size:6px 6px;background-repeat:no-repeat}
-.form select option{color:#111}
-.form textarea{height:120px;padding:12px 14px;resize:vertical}
-.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--lime)}
-.form .full{grid-column:1/-1}
-.form .chips{display:flex;flex-wrap:wrap;gap:8px}
-.form .chips input{position:absolute;opacity:0;width:1px;height:1px}
-.form .chips span{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(242,240,234,.25);font-size:14px;font-weight:700;cursor:pointer}
-.form .chips input:checked+span{background:var(--lime);color:var(--navy);border-color:var(--lime)}
-.form .chips input:focus-visible+span{outline:2px solid var(--lime);outline-offset:2px}
-.form .agree{display:flex;gap:10px;align-items:center;font-size:13px;color:rgba(242,240,234,.7)}
-.form .agree input{width:20px;height:20px;accent-color:var(--lime)}
-.form .send{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
-.form button{height:54px;padding:0 28px;border:0;border-radius:12px;background:var(--lime);color:var(--navy);font-weight:900;font-size:16px;cursor:pointer}
-.form .msg{font-size:14px;color:var(--lime);min-height:22px}
-.form .err{color:#FFB4A8}
-@media(max-width:600px){.form{grid-template-columns:minmax(0,1fr)}}
+.ask{max-width:860px;margin:44px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:left}
+.askc{display:flex;flex-direction:column;gap:6px;padding:24px;border-radius:6px 20px 6px 6px;border:1.5px solid rgba(242,240,234,.22);background:rgba(242,240,234,.05);transition:background .2s,border-color .2s}
+.askc small{font-size:13px;font-weight:800;color:var(--lime)}
+.askc b{font-size:clamp(20px,2.4vw,30px);font-weight:900;letter-spacing:-.02em;line-height:1.2;overflow-wrap:anywhere}
+.askc span{font-size:14px;color:rgba(242,240,234,.7)}
+@media(hover:hover){.askc:hover{border-color:var(--lime);background:rgba(212,242,90,.1)}}
+.ask p{grid-column:1/-1;margin:4px 0 0;font-size:15px;color:rgba(242,240,234,.75)}
+@media(max-width:600px){.ask{grid-template-columns:minmax(0,1fr)}}
 /* replace-photo tag */
 .swap{position:relative;display:block}
 .swap::after{content:"실제 사진 교체";position:absolute;right:8px;top:8px;z-index:2;font-size:12px;font-weight:800;letter-spacing:.04em;padding:3px 8px;border-radius:999px;background:rgba(13,24,48,.72);color:var(--lime);pointer-events:none}
 body.clean .swap::after{display:none}
-.tgl{position:fixed;left:max(2vw,16px);bottom:16px;z-index:50;height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--ink);background:var(--paper);font-size:12px;font-weight:800;cursor:pointer;opacity:.85}
 
 /* hero 3D (회전 사옥) */
 .hero{background:var(--paper)}
@@ -469,6 +458,7 @@ body.clean .swap::after{display:none}
 .zg[aria-checked=true] .zs{background:var(--lime);border-color:var(--lime);box-shadow:0 0 0 3px rgba(212,242,90,.35)}
 .zg[aria-checked=true] .zk{background:var(--navy)}
 
+.h3still{display:none}.flat .h3still{display:block;position:absolute;left:50%;top:80px;transform:translateX(-50%);height:min(62%,560px);width:auto;max-width:80vw;object-fit:contain}.flat .h3f,.flat .h3b,.flat .c3{display:none}
 .h3fade{position:absolute;left:0;right:0;bottom:0;height:14vh;z-index:3;pointer-events:none;background:linear-gradient(rgba(242,240,234,0),var(--paper))}
 .h3tip{position:fixed;z-index:60;pointer-events:none;padding:8px 12px;border-radius:10px;background:var(--navy);color:#fff;font-size:13px;font-weight:700;white-space:nowrap;transform:translate(14px,14px);opacity:0;transition:opacity .15s}
 .h3tip em{font-style:normal;color:var(--lime);margin-left:6px}
@@ -606,6 +596,10 @@ body.clean .swap::after{display:none}
 .cd .cs-tag{position:absolute;left:20px;top:20px;padding:3px 9px;border-radius:999px;background:var(--lime);color:var(--navy);font-size:12px;font-weight:900;letter-spacing:.06em}
 @media(max-width:900px){#filt button{min-height:40px}}
 @media(max-width:600px){.h3t .ks{display:none}}
+.h3t::before{content:"";position:absolute;z-index:-1;inset:-34px -40px -26px;background:radial-gradient(closest-side,rgba(242,240,234,.96) 45%,rgba(242,240,234,.8) 70%,rgba(242,240,234,0));pointer-events:none}
+.h3t{isolation:isolate}
+@media(max-width:900px){.h3t::before{display:none}.hero::before{content:"";position:absolute;z-index:3;left:0;right:0;top:0;height:210px;pointer-events:none;background:linear-gradient(var(--paper) 74%,rgba(242,240,234,0))}.h3f button{background:rgba(242,240,234,.86);border-radius:8px;padding:2px 8px}}
+@media(max-width:600px){.cd p{flex-direction:column;gap:2px;line-height:1.35}}
 /* step5: mobile history fold */
 .tlmore{display:none}
 @media(max-width:600px){.tl.fold li:not(.k){display:none}.tlmore{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;margin-top:14px;border:1.5px solid rgba(242,240,234,.35);border-radius:999px;background:none;color:var(--paper);font:inherit;font-size:14px;font-weight:800;cursor:pointer}}
@@ -618,13 +612,6 @@ body.clean .swap::after{display:none}
 @media(min-width:1100px){.tn{display:flex}}
 .h3t{bottom:calc(7vh + 52px)}
 .req{color:var(--lime);margin-left:2px}
-.form details{grid-column:1/-1;border-top:1px solid rgba(242,240,234,.18);padding-top:4px}
-.form summary{display:flex;align-items:center;min-height:44px;cursor:pointer;font-size:14px;font-weight:800;color:rgba(242,240,234,.8);list-style:none}
-.form summary::-webkit-details-marker{display:none}
-.form summary::after{content:"+";margin-left:8px;color:var(--lime);font-size:18px}
-.form details[open] summary::after{content:"−"}
-.form .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:6px 0 10px}
-@media(max-width:600px){.form .more{grid-template-columns:1fr}}
 /* about: x/y/z axes motion graphic behind the text (2027 vision key visual) */
 .co{position:relative;overflow:hidden}
 .co>.wrap{position:relative;z-index:1}
@@ -771,7 +758,7 @@ body.clean .swap::after{display:none}
   <nav class="h3ui h3f" aria-label="분야 필터"><p>프로젝트</p><div id="filt"></div></nav>
   <div class="h3ui h3t" aria-hidden="true"><div class="k">XTL · EXPERIENCE THROUGH THE LINE<span class="ks"> · SINCE 2003</span></div><p class="h">경험을 넘어 <u>영감</u>으로,<br>모든 선을 꿰뚫다<em>.</em></p></div>
   <div class="h3ui h3b"><button class="zg" id="zg" type="button" role="switch" aria-checked="false" aria-label="무중력 모드"><span class="zs"><em class="zt">OFF</em><i class="zk"></i></span></button></div>
-  <p class="h3ui h3err" id="err">이 브라우저에서 3D 화면을 열 수 없습니다. 최신 크롬이나 사파리에서 열어 주세요.</p>
+  <img class="h3still" src="img/floors.webp" alt="윌링투 사옥 모형" loading="lazy">
 </section>
 <div class="h3tip" id="tip"></div>
 <div class="flab" id="flab"></div>
@@ -807,7 +794,7 @@ body.clean .swap::after{display:none}
         <div><dt>설립</dt><dd>2003년 2월 10일 · 자본금 3억원</dd></div>
         <div><dt>본사</dt><dd>서울시 마포구 신수로 62-4 (신수동, 광흥창빌딩) · 사옥 전체</dd></div>
         <div><dt>제작 공장</dt><dd>경기도 파주시 탄현면 금승리 445-29</dd></div>
-        <div><dt>연락처</dt><dd><span style="white-space:nowrap">T <span data-ct="tel">02-3445-1100</span></span> · <span style="white-space:nowrap">F <span data-ct="fax">02-3445-8805</span></span></dd></div>
+        <div><dt>연락처</dt><dd><a class="tl1" data-tel href="tel:02-3445-1100">T <span data-ct="tel">02-3445-1100</span></a> · <span style="white-space:nowrap">F <span data-ct="fax">02-3445-8805</span></span></dd></div>
         <div><dt>사업 분야</dt><dd>광고대행 · 옥외광고 · 인쇄 및 출판 · 스포츠 마케팅 · 선수 매니지먼트 · 이벤트 및 박람회</dd></div>
         <div class="nums"><span><b><span data-yrs>23</span><small>년</small></b>현장 경험</span><span><b><span data-ct="nProj">115</span><small>건</small></b>최근 수행</span><span><b><span data-ct="nPartner">50</span><small>개사</small></b>전국 협력망</span></div>
       </dl>
@@ -1186,7 +1173,7 @@ body.clean .swap::after{display:none}
 </g></svg><figcaption><b>WILLINGTO HQ</b>광흥창역 4번 출구에서 독막로를 따라 동쪽으로 걷다가, 신수로에서 오른쪽으로 꺾으면 바로입니다. <small>© OpenStreetMap contributors</small></figcaption></figure>
       <div class="lcards">
         <article class="lc rv"><span class="tag">HEADQUARTERS</span><h3>윌링투 본사</h3><p class="ad">서울 마포구 신수로 62-4</p>
-          <dl><div><dt>대중교통</dt><dd><b>6호선 광흥창역 4번 출구</b>에서 도보 약 2분(130m)<br>6호선 대흥역에서는 독막로를 따라 약 10분</dd></div><div><dt>주차</dt><dd>방문 전 연락 주시면 안내해 드립니다.</dd></div><div><dt>전화</dt><dd><span style="white-space:nowrap">02-3445-1100</span></dd></div></dl>
+          <dl><div><dt>대중교통</dt><dd><b>6호선 광흥창역 4번 출구</b>에서 도보 약 2분(130m)<br>6호선 대흥역에서는 독막로를 따라 약 10분</dd></div><div><dt>주차</dt><dd>방문 전 연락 주시면 안내해 드립니다.</dd></div><div><dt>전화</dt><dd><a class="tl1" data-tel href="tel:02-3445-1100"><span data-ct="tel">02-3445-1100</span></a></dd></div></dl>
           <div class="lb2"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%8B%A0%EC%88%98%EB%A1%9C%2062-4" target="_blank" rel="noopener">네이버 지도 ↗</a><a href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%8B%A0%EC%88%98%EB%A1%9C%2062-4" target="_blank" rel="noopener">카카오맵 ↗</a></div></article>
         <article class="lc rv"><span class="tag">FACTORY</span><h3>파주 제작 공장</h3><p class="ad">경기도 파주시 탄현면 금승리 445-29</p>
           <dl><div><dt>역할</dt><dd>디자인연구소, 출력·제작실, 현장 구조물 제작</dd></div></dl>
@@ -1203,33 +1190,20 @@ body.clean .swap::after{display:none}
     <svg class="topo" id="topo5" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
     <h2 class="end rv"><small class="ek">XTL · EXPERIENCE THROUGH THE LINE</small><span class="b">경험을 넘어 영감으로,</span><br><span class="s">모든 선을 꿰뚫다.</span>
       <svg viewBox="0 0 560 44" aria-hidden="true"><path d="M12 28 C 120 8, 250 6, 360 16 C 440 23, 500 30, 548 14"/></svg></h2>
-    <form class="form" id="form" novalidate>
-      <div><label for="f-name">이름<span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" autocomplete="name" required></div>
-      <div><label for="f-co">회사·기관<span class="req" aria-hidden="true">*</span></label><input id="f-co" name="company" autocomplete="organization" required></div>
-      <div><label for="f-tel">연락처<span class="req" aria-hidden="true">*</span></label><input id="f-tel" name="tel" type="tel" autocomplete="tel" placeholder="010-0000-0000" required></div>
-      <div><label for="f-mail">이메일 (선택)</label><input id="f-mail" name="email" type="email" autocomplete="email" placeholder="name@company.com"></div>
-      <div class="full"><label for="f-msg">내용</label><textarea id="f-msg" name="message" placeholder="행사 개요, 장소, 필요한 범위(기획·제작·운영)를 적어 주세요."></textarea></div>
-      <details><summary>자세히 적기 (선택)</summary><div class="more">
-      <div class="full"><label>문의 분야</label><div class="chips" role="group" aria-label="문의 분야">
-        <label><input type="checkbox" name="type" value="SX"><span>스포츠 대회</span></label>
-        <label><input type="checkbox" name="type" value="EX"><span>행사·런칭</span></label>
-        <label><input type="checkbox" name="type" value="GX"><span>잔디·그라운드</span></label>
-        <label><input type="checkbox" name="type" value="CX"><span>디자인·제작</span></label></div></div>
-      <div><label for="f-date">행사 예정일</label><input id="f-date" name="date" type="month"></div>
-      <div><label for="f-scale">예상 규모</label><select id="f-scale" name="scale"><option value="">선택</option><option>500명 이하</option><option>500~3,000명</option><option>3,000~10,000명</option><option>10,000명 이상</option><option>미정</option></select></div>
-      </div></details>
-      <label class="agree full"><input type="checkbox" id="f-ok" required> 문의 답변을 위한 개인정보 수집·이용에 동의합니다.</label>
-      <div class="send full"><p class="msg" id="fmsg" aria-live="polite"></p><button type="submit">문의 보내기 ↗</button></div>
-    </form>
+    <div class="ask">
+      <a class="askc" id="askTel" href="tel:02-3445-1100"><small>전화 문의</small><b data-ct="tel">02-3445-1100</b><span>누르면 전화로 연결됩니다</span></a>
+      <a class="askc" id="askMail" href="mailto:ceo@willingto.co.kr?subject=%5B%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%AC%B8%EC%9D%98%5D"><small>메일 문의</small><b id="askMailT">ceo@willingto.co.kr</b><span>누르면 메일 앱이 열립니다</span></a>
+      <p>행사 이름, 날짜, 장소, 필요한 범위(기획·제작·운영)를 함께 알려 주시면 더 빨리 답해 드립니다.</p>
+    </div>
     <div class="flogo"><svg class="flsvg" viewBox="222.70 242.08 379.37 47.80" role="img" aria-label="WILLINGTO"><use href="#wtlogo"/></svg></div>
     <div class="fcols">
       <div><b>(주)윌링투</b>대표 <span data-ct="ceoName">송규하</span></div>
       <div><b>본사</b>서울시 마포구 신수로 62-4</div>
       <div><b>제작 공장</b>경기도 파주시 탄현면 금승리 445-29</div>
-      <div><b>연락처</b><span style="white-space:nowrap">T <span data-ct="tel">02-3445-1100</span></span><br>www.willingto.co.kr</div>
+      <div><b>연락처</b><a class="tl1" data-tel href="tel:02-3445-1100">T <span data-ct="tel">02-3445-1100</span></a><br><a class="tl1" data-mail href="mailto:ceo@willingto.co.kr">ceo@willingto.co.kr</a></div>
       <div id="broDl" hidden><b>회사소개서</b><a id="broA" href="#" download>PDF 내려받기 ↓</a></div>
     </div>
-    <div class="legal"><span>© <span data-yr>2026</span> WILLINGTO. <a href="#admin" class="admlink" id="admLink">관리자</a></span></div>
+    <div class="legal"><span>© <span data-yr>2026</span> WILLINGTO. <a href="#admin" class="admlink" id="admLink" hidden>관리자</a></span></div>
   </div>
 </footer>
 <div class="adm" id="adm" role="dialog" aria-modal="true" aria-label="홈페이지 관리" hidden>
@@ -1239,9 +1213,6 @@ body.clean .swap::after{display:none}
 </div>
 </main>
 
-<script src="vendor/three.min.js"></script>
-<script src="vendor/GLTFLoader.js"></script>
-<script src="vendor/SVGLoader.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -1249,7 +1220,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* loader */
 function heroDone(){$('loader').classList.add('gone')}
-setTimeout(heroDone,7000);
+setTimeout(heroDone,1500);
 
 /* contour lines: seeded smooth curves */
 function topo(svg,seed,n){
@@ -1452,11 +1423,15 @@ renderDiv('SX');
 function openWork(w){selF=-1;$('wpc').innerHTML=`<span class="tag">${w.cat}${w.y?' · '+esc(w.y):''}</span><h2>${esc(w.t)}</h2><img class="${w.pt?'pt':''}" src="${esc(w.src)}" alt="${esc(w.t)} 현장"><p>${esc(w.d)}</p>`;wp.classList.add('open')}
 $('wpx').onclick=()=>wp.classList.remove('open');addEventListener('keydown',e=>{if(e.key==='Escape')wp.classList.remove('open')});
 /* ---------- 3D ---------- */
-if(!window.THREE){$('err').style.display='block';heroDone();}
-else{
+const LIB=["vendor/three.min.js","vendor/GLTFLoader.js","vendor/SVGLoader.js"];
+const loadJS=u=>new Promise((ok,no)=>{const e=document.createElement('script');e.src=u;e.onload=ok;e.onerror=()=>no(new Error('load '+u));document.head.appendChild(e)});
+/* no WebGL or library blocked: show a still of the building, keep the rest of the page working */
+function no3D(e){console.warn('3D off',e&&e.message);$('home').classList.add('flat');heroDone()}
+loadJS(LIB[0]).then(()=>Promise.all([loadJS(LIB[1]),loadJS(LIB[2])])).then(init3D).catch(no3D);
+function init3D(){
 const canvas=$('c3');const heroEl=$('home');
 let renderer;
-try{renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});}catch(e){$('err').style.display='block';heroDone();throw e}
+try{renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});}catch(e){no3D(e);return}
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
 renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
 const scene=new THREE.Scene();scene.fog=new THREE.Fog(0xF2F0EA,34,70);
@@ -1530,7 +1505,7 @@ new THREE.GLTFLoader(loadMgr).load('hq.json',g=>{
    tg.computeBoundingBox();const bx=tg.boundingBox;const w=bx.max.x-bx.min.x,hh=bx.max.y-bx.min.y;const k=Math.min(.5/hh,10.4/w);
    const m=new THREE.Mesh(tg,[signMat,sideMat]);m.scale.set(k,-k,-.12);m.position.set(-(bx.min.x+w/2)*k,bx.max.y*k,.12);m.raycast=()=>{};grp.add(m);}
   bldReady=true;revealT=0;
-},undefined,e=>{console.warn(e);$('err').textContent='사옥 3D 모델을 불러오지 못했습니다.';$('err').style.display='block'});
+},undefined,e=>console.warn('building model',e));
 
 /* cards on a helix */
 const helix=new THREE.Group();scene.add(helix);
@@ -1593,7 +1568,7 @@ const ray=new THREE.Raycaster(),mouse=new THREE.Vector2(-9,-9);let mx=0,my=0;
 const tip=$('tip');const flab=$('flab');
 function floorBody(f){const d=FL[f];
   if(d[2]==='about')return `<h2>About<br>윌링투</h2><p>2003년 대한축구협회 협력업체로 시작해 국가대표, FIFA 월드컵, 동계올림픽, 글로벌 브랜드 런칭까지. 현장을 기획하고, 만들고, 운영하는 Creative Inspirers입니다.</p><div class="st"><div><b>23년</b><span>현장 경험</span></div><div><b>${(window.__CT||{}).nProj||115}건</b><span>최근 수행 프로젝트</span></div><div><b>50개사</b><span>전국 협력망</span></div><div><b>4개</b><span>SX · EX · CX · GX</span></div></div><a class="go2" href="#company">연혁·인사말 보기 ↓</a>`;
-  if(d[2]==='contact')return `<h2>다음 현장,<br>함께 만들어요.</h2><div class="inf"><div><b>본사</b>서울시 마포구 신수로 62-4</div><div><b>제작 공장</b>경기도 파주시 탄현면 금승리 445-29</div><div><b>전화</b>${(window.__CT||{}).tel||'02-3445-1100'}</div><div><b>웹</b>www.willingto.co.kr</div></div><a class="go2" href="#location">찾아오시는 길 ↓</a> <a class="go2" href="#contact">문의 남기기 ↓</a>`;
+  if(d[2]==='contact')return `<h2>다음 현장,<br>함께 만들어요.</h2><div class="inf"><div><b>본사</b>서울시 마포구 신수로 62-4</div><div><b>제작 공장</b>경기도 파주시 탄현면 금승리 445-29</div><div><b>전화</b>${(window.__CT||{}).tel||'02-3445-1100'}</div><div><b>웹</b>www.willingto.co.kr</div></div><a class="go2" href="#location">찾아오시는 길 ↓</a> <a class="go2" href="#contact">문의하기 ↓</a>`;
   const k=d[3],ws=W.filter(w=>w.cat===k);
   return `<h2>${esc(d[1])}</h2><p>${esc(DIV[k][1])}</p><div class="th">${ws.map(w=>`<button data-w="${W.indexOf(w)}"><img src="${esc(w.src)}" alt=""><span>${esc(w.t)}</span></button>`).join('')}</div><p class="src">사진 ${ws.length}건 · 사옥 둘레의 같은 분야 사진도 함께 밝아집니다.</p>`}
 function openFloor(f){selF=f;const d=FL[f];
@@ -1663,8 +1638,8 @@ canvas.style.cursor='grab';
 requestAnimationFrame(tick);
 }
 /* header color over dark sections */
-const darks=[...document.querySelectorAll('.dk,.hof')];
-const onScroll=()=>{const y=40;$('top').classList.toggle('dark',darks.some(d=>{const b=d.getBoundingClientRect();return b.top<y&&b.bottom>y}))};
+const darks=[...document.querySelectorAll('.dk,.hof,.fbox')];
+const onScroll=()=>{const y=40;$('top').classList.toggle('bar',scrollY>24);$('top').classList.toggle('dark',darks.some(d=>{const b=d.getBoundingClientRect();return b.top<y&&b.bottom>y}))};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 /* menu */
@@ -1700,8 +1675,7 @@ document.querySelectorAll('[data-yrs]').forEach(e=>e.textContent=YRS);document.q
 /* step4: current-section nav + brochure CTA */
 {const links=[...document.querySelectorAll('.tn a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href')));let raf=0;
  const upd=()=>{raf=0;const y=innerHeight*.35;let cur=-1;secs.forEach((s,i)=>{if(!s)return;const r=s.getBoundingClientRect();if(r.top<y&&r.bottom>y)cur=i});links.forEach((a,i)=>a.setAttribute('aria-current',String(i===cur)))};
- addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true});upd();
- const dc=$('docCta');if(dc)dc.addEventListener('click',()=>{const d=document.querySelector('.form details');if(d)d.open=true;const c=document.querySelector('.form input[value="DOC"]');if(c)c.checked=true;const m=$('f-msg');if(m&&!m.value)m.value='회사소개서를 받아 보고 싶습니다.'})}
+ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true});upd();}
 /* xtl flow: steps light up in order as you scroll */
 {const xf=$('xflow');if(xf){const its=[...xf.children];let raf=0;
  const upd=()=>{raf=0;const r=xf.getBoundingClientRect(),H=innerHeight;const p=reduce?1:Math.max(0,Math.min(1,(H*.85-r.top)/(r.height+H*.3)));
@@ -1787,7 +1761,7 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
     setSettings(await loadSettings());
     db.collection('projects').orderBy('createdAt','desc').limit(500).onSnapshot(s=>setItems(s.docs.map(d=>({id:d.id,...d.data()}))),e=>console.warn('projects',e&&e.code))},
   async open(){if(!db){try{db=await claude.use('db')}catch(e){}}
-    if(!db)return{view:'msg',text:'이 테스트 사이트에서는 관리자 기능을 쓸 수 없습니다. 관리자 화면은 Claude 작업본에서 회사 메일 계정으로 엽니다.'};
+    if(!db)return{view:'msg',text:'이 주소에서는 관리자 기능을 쓸 수 없습니다.'};
     if(!assets){try{assets=await claude.use('assets')}catch(e){assets=null}}
     if(!assets)return{view:'msg',text:'이 계정에는 편집 권한이 없어 관리자 화면을 열 수 없습니다. 페이지 소유자에게 편집자(Editor) 권한을 요청해 주세요.'};
     if(!usr){try{usr=await claude.use('user')}catch(e){usr=null}}
@@ -1846,6 +1820,8 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
    const box=document.querySelector('[data-ct="ceo"]');
    if(box&&c.ceo!==CT_DEF.ceo){box.innerHTML=c.ceo.split(/\n\s*\n/).map(par=>'<p>'+par.split('\n').map(l=>esc2(l).replace(/\{업력\}/g,`<span data-yrs>${YRS}</span>`)).join('<br class="d"> ')+'</p>').join('')}
    ['ceoName','nProj','nPartner','tel','fax'].forEach(k=>document.querySelectorAll(`[data-ct="${k}"]`).forEach(e=>{if(c[k])e.textContent=c[k]}));
+   if(c.tel)document.querySelectorAll('[data-tel],#askTel').forEach(a=>a.href='tel:'+c.tel.replace(/[^0-9+-]/g,''));
+   const mt=(ST.mailTo||[])[0];if(mt){$('askMail').href='mailto:'+mt+'?subject='+encodeURIComponent('[홈페이지 문의]');$('askMailT').textContent=mt;document.querySelectorAll('[data-mail]').forEach(a=>{a.href='mailto:'+mt;a.textContent=mt})}
    const tl=$('tl');if(tl&&JSON.stringify(c.hist)!==JSON.stringify(CT_DEF.hist)){tl.innerHTML=c.hist.filter(h=>h[0]||h[1]).map(h=>`<li class="${h[2]?'k':''}"><b>${esc2(h[0])}</b><span>${esc2(h[1])}</span></li>`).join('');if(window.__tlLabel)window.__tlLabel()}
    const bd=$('broDl'),ba=$('broA');if(bd&&ba){const b=ST.brochure;bd.hidden=!(b&&b.url);if(b&&b.url){ba.href=BE.broUrl(b);ba.setAttribute('download',b.name||'willingto.pdf');ba.textContent=`PDF 내려받기 ↓ (${kb(b.size||0)})`}}}
 
@@ -1880,6 +1856,7 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
    if(r.view==='app'){me=r.user||'';enterApp()}else gate(`<p class="ad-msg">${esc2(r.text)}</p>`)}
  function closeAdm(){adm.hidden=true;document.body.style.overflow='';state='';if(location.hash==='#admin')history.replaceState(null,'',location.pathname+location.search);if(lastFocus&&lastFocus.focus)lastFocus.focus()}
  addEventListener('keydown',e=>{if(e.key!=='Escape'||adm.hidden)return;if(!$('adDrawer').hidden){closeDrawer();return}closeAdm()});
+ if(window.claude)$('admLink').hidden=false;
  $('admLink').addEventListener('click',e=>{e.preventDefault();openAdm()});
  if(location.hash==='#admin')setTimeout(openAdm,300);
  addEventListener('hashchange',()=>{if(location.hash==='#admin'&&adm.hidden)openAdm()});
@@ -2123,8 +2100,8 @@ const LOGOS=[["kfa","대한축구협회"],["kleague","한국프로축구연맹"]
      ${ADM.list.map(m=>`<div class="ad-row"><div><b>${esc2(m.email)}</b><span>관리자 · ${fmtD(m.addedAt)} 추가</span></div>${isOwn?`<button type="button" class="ad-btn sm danger" data-am="${esc2(m.email)}">빼기</button>`:''}</div>`).join('')}
      ${isOwn?`<div class="ad-addrow ad-mailrow"><input id="aNew" inputmode="email" autocomplete="off" placeholder="아이디 (예: hong)" aria-label="추가할 관리자 회사 메일 아이디"><span class="ad-dom">@${DOMAIN}</span><button type="button" class="ad-btn sm pri" id="aAdd">관리자 추가</button></div>`:''}
      <p class="ad-mut" style="margin:12px 0 0">${esc2(BE.caps.accountNote)}</p></div>
-    <div class="ad-card"><h2>문의 메일 <small>홈페이지 문의 폼 → 메일</small></h2>
-     <p class="ad-mut" style="margin:0 0 10px">홈페이지 문의 폼에 적힌 내용이 아래 주소로 메일로 갑니다. 답장을 누르면 문의한 분에게 바로 회신됩니다. 관리자 페이지에는 문의를 쌓아 두지 않습니다.${BE.caps.mail?'':' <b>이 작업본에서는 실제 메일이 나가지 않습니다.</b>'}</p>
+    <div class="ad-card"><h2>문의 메일 <small>홈페이지에 표시되는 주소</small></h2>
+     <p class="ad-mut" style="margin:0 0 10px">첫 번째 주소가 홈페이지의 메일 문의 단추와 맨 아래 연락처에 표시됩니다. 비워 두면 기본 주소(ceo@willingto.co.kr)가 나옵니다.</p>
      ${M.length?M.map((m,i)=>`<div class="ad-row"><div><b>${esc2(m)}</b><span>${i===0?'기본 받는 주소':'함께 받는 주소'}</span></div><button type="button" class="ad-btn sm danger" data-rm="${i}">빼기</button></div>`).join(''):`<p class="ad-msg">아직 주소가 없습니다.${BE.caps.mail?' 서버 기본 주소로 갑니다.':''}</p>`}
      <div class="ad-addrow"><input id="mNew" type="email" placeholder="받는 주소 추가 (예: sales@willingto.co.kr)" aria-label="받는 주소 추가"><button type="button" class="ad-btn sm pri" id="mAdd">추가</button></div>
      ${BE.caps.mail?`<button type="button" class="ad-btn sm" id="mTest" style="margin-top:10px">테스트 메일 보내기</button>`:''}</div></div>
@@ -2218,16 +2195,6 @@ document.querySelectorAll('.swapf img,.cd img,.side img,.mcard img').forEach(img
 document.querySelectorAll('.cd .swap').forEach(w=>{w.style.flex='1';w.style.minHeight='0';w.firstChild.style.height='100%'});
 document.querySelectorAll('.mcard .swap').forEach(w=>{w.style.height='100%'});
 document.querySelectorAll('.side .swap').forEach(w=>{w.style.position='absolute';w.style.inset='0';w.style.zIndex='-1'});
-const tg=document.createElement('button');tg.className='tgl';tg.type='button';tg.textContent='교체 표시 끄기';document.body.appendChild(tg);
-tg.onclick=()=>{const c=document.body.classList.toggle('clean');tg.textContent=c?'교체 표시 켜기':'교체 표시 끄기'};
-
-/* contact form */
-$('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=$('fmsg');m.classList.remove('err');
-  const need=[['f-name','이름'],['f-co','회사·기관'],['f-tel','연락처']].filter(([id])=>!$(id).value.trim());
-  if(need.length){m.classList.add('err');m.textContent=need.map(x=>x[1]).join(', ')+'을(를) 입력해 주세요.';$(need[0][0]).focus();return}
-  if($('f-mail').value.trim()&&!$('f-mail').checkValidity()){m.classList.add('err');m.textContent='이메일 형식을 확인해 주세요.';$('f-mail').focus();return}
-  if(!$('f-ok').checked){m.classList.add('err');m.textContent='개인정보 수집·이용 동의가 필요합니다.';return}
-  m.textContent='시안 화면이라 실제로 전송되지는 않습니다. 공개 시 담당자 메일로 연결됩니다.';});
 }
 
 /* logo hidden anim on touch */
